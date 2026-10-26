@@ -16,6 +16,7 @@ export default function CaseStudyClient({
   nextProject: ProjectItem;
   relatedProjects: ProjectItem[];
 }) {
+  const bp = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const setActiveCluster = useSceneStore((s) => s.setActiveCluster);
   const setCursor = useSceneStore((s) => s.setCursor);
 
@@ -298,7 +299,7 @@ export default function CaseStudyClient({
                   >
                     <div className="aspect-[16/10] bg-[#0B0D10] overflow-hidden">
                       <img
-                        src={vis.src}
+                        src={`${bp}${vis.src}`}
                         alt={vis.title}
                         width={1280}
                         height={800}

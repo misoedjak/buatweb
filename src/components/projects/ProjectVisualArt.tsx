@@ -21,7 +21,7 @@ export default function ProjectVisualArt({
   project: ProjectItem;
   compact?: boolean;
 }) {
-  // 01: Lighthouse screenshot switcher
+  const bp = process.env.NEXT_PUBLIC_BASE_PATH || "";
   const [activeSlide, setActiveSlide] = useState(0);
 
   // 02: Nova Academy view mode (Visual Captures vs Interactive Mastery Simulator)
@@ -96,7 +96,7 @@ export default function ProjectVisualArt({
         >
           {current?.src && (
             <img
-              src={current.src}
+              src={`${bp}${current.src}`}
               alt={current.title}
               loading="lazy"
               decoding="async"
@@ -221,7 +221,7 @@ export default function ProjectVisualArt({
             <div className="relative aspect-[16/9] bg-[#0B0D10] border border-[#34383D] overflow-hidden">
               {currentPhoto?.src && (
                 <img
-                  src={currentPhoto.src}
+                  src={`${bp}${currentPhoto.src}`}
                   alt={currentPhoto.title}
                   loading="lazy"
                   decoding="async"
@@ -433,7 +433,7 @@ export default function ProjectVisualArt({
           } w-full bg-[#0B0D10] overflow-hidden`}
         >
           <img
-            src={currentStage.image}
+            src={`${bp}${currentStage.image}`}
             alt={currentStage.name}
             loading="lazy"
             decoding="async"
