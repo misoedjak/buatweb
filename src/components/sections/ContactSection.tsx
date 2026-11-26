@@ -1,46 +1,53 @@
 "use client";
 
 import React, { useState } from "react";
-import { ArrowUpRight, ArrowUp, Check, Copy } from "lucide-react";
-import { useSceneStore } from "@/lib/store";
+import {
+  Mail,
+  Globe,
+  Github,
+  Linkedin,
+  Copy,
+  Check,
+  ArrowUp,
+  ArrowUpRight,
+} from "lucide-react";
+import {
+  DotMatrix,
+  SparkleCluster,
+  SwishUnderline,
+  TopographicWaves,
+} from "@/components/ui/BrandMotifs";
 
 const INQUIRY_SCOPES = [
   {
     id: "custom-app",
-    label: "Custom Web / E-Commerce App",
-    subject: "Project Inquiry: Custom Web or E-Commerce Application",
-    body: "Hi Misael,%0D%0A%0D%0AI'm reaching out to discuss building a custom web or e-commerce system.%0D%0A%0D%0AProject Goal:%0D%0ATimeline:%0D%0A",
+    label: "Custom Web / E-Commerce",
+    subject: "BUATWEB Inquiry: Custom Web or E-Commerce App",
+    body: "Hi Misael,%0D%0A%0D%0AI'm reaching out via Buatweb.com to discuss building a custom web or e-commerce system.%0D%0A%0D%0AProject Goal:%0D%0ATimeline:%0D%0A",
   },
   {
     id: "ai-system",
     label: "AI Assistant & Automation",
-    subject: "Project Inquiry: AI Assistant / Workflow Automation",
-    body: "Hi Misael,%0D%0A%0D%0AI'd like to explore building an AI assistant or automating an internal workflow.%0D%0A%0D%0AUse Case:%0D%0ATimeline:%0D%0A",
+    subject: "BUATWEB Inquiry: AI Assistant / Workflow Automation",
+    body: "Hi Misael,%0D%0A%0D%0AI'd like to discuss an AI assistant or workflow automation project.%0D%0A%0D%0AUse Case:%0D%0ATimeline:%0D%0A",
   },
   {
     id: "edtech",
-    label: "EdTech / Learning Platform",
-    subject: "Project Inquiry: EdTech Platform / CBT System",
+    label: "EdTech / LMS / CBT",
+    subject: "BUATWEB Inquiry: EdTech Platform / CBT System",
     body: "Hi Misael,%0D%0A%0D%0AWe are looking to build or upgrade an educational platform or testing system.%0D%0A%0D%0AOrganization:%0D%0ATimeline:%0D%0A",
   },
   {
-    id: "creative-web",
-    label: "Interactive 3D / Brand Website",
-    subject: "Project Inquiry: High-Converting Interactive Brand Website",
-    body: "Hi Misael,%0D%0A%0D%0AWe'd love to build a high-impact interactive website for our brand.%0D%0A%0D%0ACompany / Brand:%0D%0ATimeline:%0D%0A",
+    id: "brand-web",
+    label: "Company / Brand Website",
+    subject: "BUATWEB Inquiry: Brand or Company Website",
+    body: "Hi Misael,%0D%0A%0D%0AWe'd love to build a high-impact website with BUATWEB.%0D%0A%0D%0ABrand:%0D%0ATimeline:%0D%0A",
   },
-  {
-    id: "hiring",
-    label: "Engineering Role / Advisory",
-    subject: "Opportunity: Engineering Role / Technical Advisory",
-    body: "Hi Misael,%0D%0A%0D%0AI'm reaching out regarding a software/AI engineering role or advisory opportunity.%0D%0A%0D%0ACompany:%0D%0ARole / Scope:%0D%0A",
-  },
-];
+] as const;
 
 export default function ContactSection() {
   const [copied, setCopied] = useState(false);
   const [selectedScopeId, setSelectedScopeId] = useState<string>("custom-app");
-  const setCursor = useSceneStore((s) => s.setCursor);
 
   const selectedScope =
     INQUIRY_SCOPES.find((s) => s.id === selectedScopeId) ?? INQUIRY_SCOPES[0];
@@ -55,7 +62,7 @@ export default function ContactSection() {
       setCopied(true);
       setTimeout(() => setCopied(false), 2500);
     } catch {
-      // Fallback ignored
+      // Clipboard fallback ignored
     }
   };
 
@@ -64,51 +71,34 @@ export default function ContactSection() {
   };
 
   return (
-    <section
-      id="contact"
-      className="relative pt-28 md:pt-40 pb-14 z-10 border-t border-[#34383D]/70"
-    >
-      <div className="max-w-[1600px] mx-auto px-6 md:px-10">
-        {/* Main Contact Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-28 md:pb-36 border-b border-[#34383D]">
-          <div className="lg:col-span-4 space-y-4">
-            <p className="font-mono text-xs tracking-[0.22em] uppercase text-[#A6D8CD]">
-              07 / START A CONVERSATION
-            </p>
-            <div className="h-[1px] w-12 bg-[#34383D]" />
-            <p className="font-mono text-[11px] tracking-[0.18em] uppercase text-[#969B9F]">
-              AVAILABLE FOR CLIENT PROJECTS &amp; ROLES
-            </p>
-            <div className="pt-4 space-y-2 text-sm text-[#969B9F] leading-relaxed max-w-xs">
-              <p>
-                Based in Indonesia (GMT+7) · Working with clients &amp; teams
-                worldwide.
-              </p>
-              <p className="font-mono text-xs text-[#A6D8CD]">
-                Typical response time: Under 24 hours
-              </p>
-            </div>
-          </div>
+    <>
+      {/* SLIDE 9: LET'S WORK TOGETHER */}
+      <section
+        id="contact"
+        className="relative bg-white py-20 md:py-28 overflow-hidden scroll-mt-20 border-t border-[#004AAD]/10"
+      >
+        <TopographicWaves className="pointer-events-none absolute -bottom-16 -left-16 w-60 h-60 text-[#EFF1F4] select-none" />
 
-          <div className="lg:col-span-8 space-y-10">
-            <h2 className="font-display text-[clamp(2.8rem,6.8vw,6rem)] font-bold leading-[0.94] tracking-[-0.04em] text-[#F2F0EA] uppercase">
-              <span className="block">LET&apos;S BUILD</span>
-              <span className="block">SOMETHING</span>
-              <span className="block text-[#A6D8CD]">MEANINGFUL.</span>
-            </h2>
+        <div className="relative z-10 max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+            {/* Left Column: Massive Stacked LETS WORK TOGETHER + Scope Selector */}
+            <div className="lg:col-span-5 space-y-7">
+              <div className="relative inline-flex items-start gap-4">
+                <h2 className="font-display text-[clamp(3.4rem,7.2vw,6rem)] leading-[0.9] uppercase text-[#004AAD]">
+                  <span className="block">LETS WORK</span>
+                  <span className="block">TOGETHER</span>
+                </h2>
+                <SparkleCluster className="w-12 h-12 text-[#004AAD] mt-1 shrink-0" />
+              </div>
 
-            <p className="text-lg md:text-2xl text-[#969B9F] max-w-2xl leading-relaxed">
-              Need a full-stack web application, an AI assistant for your business,
-              an educational platform, or a high-converting brand website? Select
-              what you&apos;re building below or email me directly.
-            </p>
-
-            {/* Interactive Scope Selector */}
-            <div className="space-y-3 pt-2">
-              <p className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#AEB8C1]">
-                1. WHAT WOULD YOU LIKE TO DISCUSS? (PRE-FILLS EMAIL SUBJECT)
+              <p className="text-base md:text-lg text-[#0D2448] leading-relaxed max-w-[42ch]">
+                Have a web app, e-commerce store, AI tool, or company site in
+                mind? Pick a topic below to pre-fill your email or reach out
+                directly.
               </p>
-              <div className="flex flex-wrap gap-2.5">
+
+              {/* Interactive Scope Pills */}
+              <div className="flex flex-wrap gap-2">
                 {INQUIRY_SCOPES.map((scope) => {
                   const active = scope.id === selectedScopeId;
                   return (
@@ -117,10 +107,10 @@ export default function ContactSection() {
                       type="button"
                       onClick={() => setSelectedScopeId(scope.id)}
                       aria-pressed={active}
-                      className={`min-h-[44px] px-4 py-2.5 border font-mono text-xs tracking-[0.12em] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A6D8CD] ${
+                      className={`min-h-[42px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
                         active
-                          ? "border-[#A6D8CD] bg-[#A6D8CD]/15 text-[#F2F0EA]"
-                          : "border-[#34383D] bg-[#15181B]/70 text-[#969B9F] hover:border-[#AEB8C1] hover:text-[#F2F0EA]"
+                          ? "bg-[#004AAD] text-white"
+                          : "bg-[#F4F8FF] text-[#004AAD] border border-[#004AAD]/20 hover:border-[#004AAD]"
                       }`}
                     >
                       {scope.label}
@@ -128,122 +118,154 @@ export default function ContactSection() {
                   );
                 })}
               </div>
+
+              <div className="pt-2">
+                <DotMatrix rows={3} cols={3} className="text-[#004AAD]" />
+              </div>
             </div>
 
-            {/* Primary Email CTA */}
-            <div className="pt-2 space-y-4">
-              <p className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#AEB8C1]">
-                2. SEND DIRECT EMAIL OR COPY ADDRESS
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4">
+            {/* Right Column: Slide 9 Signature Contact Rows with Bold #004AAD Underlines */}
+            <div className="lg:col-span-7 space-y-6 lg:pt-4">
+              {/* Row 1: Email + Copy */}
+              <div className="pb-5 border-b-2 border-[#004AAD] flex flex-wrap items-center justify-between gap-4">
                 <a
                   href={mailtoHref}
-                  onMouseEnter={() => setCursor("project", "SEND EMAIL")}
-                  onMouseLeave={() => setCursor("default")}
-                  className="group min-h-[56px] inline-flex items-center gap-4 border border-[#A6D8CD]/70 bg-[#15181B]/95 px-6 md:px-8 py-4 hover:border-[#A6D8CD] hover:bg-[#A6D8CD]/10 transition-all focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#A6D8CD]"
+                  className="group inline-flex items-center gap-4 text-[#004AAD] hover:text-[#003580] transition-colors min-h-[48px]"
                 >
-                  <div>
-                    <span className="block font-mono text-[10px] tracking-[0.18em] uppercase text-[#A6D8CD]">
-                      START: {selectedScope.label.toUpperCase()}
-                    </span>
-                    <span className="font-mono text-base sm:text-xl md:text-2xl text-[#F2F0EA] group-hover:text-[#A6D8CD] transition-colors break-all">
-                      misael.soedjak@gmail.com
-                    </span>
-                  </div>
-                  <ArrowUpRight className="w-5 h-5 text-[#A6D8CD] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <Mail className="w-7 h-7 shrink-0" />
+                  <span className="font-sans text-xl sm:text-2xl md:text-3xl font-extrabold break-all">
+                    misael.soedjak@gmail.com
+                  </span>
                 </a>
 
                 <button
                   type="button"
                   onClick={handleCopyEmail}
                   aria-live="polite"
-                  aria-label={
-                    copied
-                      ? "Email address copied to clipboard"
-                      : "Copy email address misael.soedjak@gmail.com to clipboard"
-                  }
-                  className="min-h-[56px] inline-flex items-center gap-2 px-5 py-4 border border-[#34383D] bg-[#0B0D10]/80 font-mono text-xs tracking-[0.18em] uppercase text-[#969B9F] hover:text-[#F2F0EA] hover:border-[#AEB8C1] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#A6D8CD]"
+                  className="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-full border-2 border-[#004AAD] text-xs font-bold uppercase tracking-wider text-[#004AAD] hover:bg-[#004AAD] hover:text-white transition-colors cursor-pointer"
                 >
                   {copied ? (
                     <>
-                      <Check className="w-4 h-4 text-[#A6D8CD]" />
-                      <span className="text-[#A6D8CD]">EMAIL COPIED</span>
+                      <Check className="w-4 h-4" />
+                      <span>Copied</span>
                     </>
                   ) : (
                     <>
                       <Copy className="w-4 h-4" />
-                      <span>COPY EMAIL</span>
+                      <span>Copy</span>
                     </>
                   )}
                 </button>
               </div>
-            </div>
 
-            {/* Social Channels */}
-            <div className="pt-8 border-t border-[#34383D]/70 grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-xl">
-              <a
-                href="https://github.com/misoedjak"
-                target="_blank"
-                rel="noopener noreferrer"
-                onMouseEnter={() => setCursor("link")}
-                onMouseLeave={() => setCursor("default")}
-                className="group min-h-[56px] flex items-center justify-between p-4 border border-[#34383D] bg-[#0B0D10]/70 hover:border-[#A6D8CD] transition-colors"
-              >
-                <div>
-                  <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#969B9F]">
-                    CODE &amp; OPEN-SOURCE WORK
-                  </p>
-                  <p className="font-display text-lg font-bold text-[#F2F0EA] group-hover:text-[#A6D8CD] transition-colors mt-0.5">
-                    GitHub / misoedjak
-                  </p>
-                </div>
-                <ArrowUpRight className="w-4 h-4 text-[#969B9F] group-hover:text-[#A6D8CD] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
+              {/* Row 2: Buatweb.com */}
+              <div className="pb-5 border-b-2 border-[#004AAD] flex items-center justify-between gap-4">
+                <a
+                  href="https://buatweb.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-4 text-[#004AAD] hover:text-[#003580] transition-colors min-h-[48px]"
+                >
+                  <Globe className="w-7 h-7 shrink-0" />
+                  <span className="font-sans text-xl sm:text-2xl md:text-3xl font-extrabold">
+                    www.buatweb.com
+                  </span>
+                </a>
+                <ArrowUpRight className="w-6 h-6 text-[#004AAD] shrink-0" />
+              </div>
 
-              <a
-                href="https://www.linkedin.com/in/misael-soedjak-56b057261/"
-                target="_blank"
-                rel="noopener noreferrer"
-                onMouseEnter={() => setCursor("link")}
-                onMouseLeave={() => setCursor("default")}
-                className="group min-h-[56px] flex items-center justify-between p-4 border border-[#34383D] bg-[#0B0D10]/70 hover:border-[#A6C5E4] transition-colors"
-              >
-                <div>
-                  <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#969B9F]">
-                    EXPERIENCE &amp; CREDENTIALS
-                  </p>
-                  <p className="font-display text-lg font-bold text-[#F2F0EA] group-hover:text-[#A6C5E4] transition-colors mt-0.5">
+              {/* Row 3: GitHub */}
+              <div className="pb-5 border-b-2 border-[#004AAD] flex items-center justify-between gap-4">
+                <a
+                  href="https://github.com/misoedjak"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-4 text-[#004AAD] hover:text-[#003580] transition-colors min-h-[48px]"
+                >
+                  <Github className="w-7 h-7 shrink-0" />
+                  <span className="font-sans text-xl sm:text-2xl md:text-3xl font-extrabold">
+                    github.com/misoedjak
+                  </span>
+                </a>
+                <ArrowUpRight className="w-6 h-6 text-[#004AAD] shrink-0" />
+              </div>
+
+              {/* Row 4: LinkedIn */}
+              <div className="pb-5 border-b-2 border-[#004AAD] flex items-center justify-between gap-4">
+                <a
+                  href="https://www.linkedin.com/in/misael-soedjak-56b057261/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-4 text-[#004AAD] hover:text-[#003580] transition-colors min-h-[48px]"
+                >
+                  <Linkedin className="w-7 h-7 shrink-0" />
+                  <span className="font-sans text-xl sm:text-2xl md:text-3xl font-extrabold">
                     LinkedIn / Misael Soedjak
-                  </p>
-                </div>
-                <ArrowUpRight className="w-4 h-4 text-[#969B9F] group-hover:text-[#A6C5E4] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
+                  </span>
+                </a>
+                <ArrowUpRight className="w-6 h-6 text-[#004AAD] shrink-0" />
+              </div>
+
+              {/* Primary Quick Email Button */}
+              <div className="pt-3">
+                <a
+                  href={mailtoHref}
+                  className="inline-flex items-center gap-3 min-h-[52px] px-8 py-3.5 rounded-full bg-[#004AAD] text-white text-base font-bold hover:bg-[#003580] transition-colors shadow-[0_10px_24px_rgba(0,74,173,0.22)]"
+                >
+                  <span>Email About: {selectedScope.label}</span>
+                  <ArrowUpRight className="w-5 h-5" />
+                </a>
+              </div>
             </div>
           </div>
         </div>
+      </section>
 
-        {/* Footer */}
-        <footer className="pt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 font-mono text-xs tracking-[0.18em] uppercase text-[#969B9F]">
-          <div className="space-y-1.5">
-            <p className="text-[#F2F0EA]">© 2026 MISAEL IMANUEL SOEDJAK</p>
-            <p className="text-[11px] text-[#969B9F]">
-              FULL-STACK ENGINEERING · AI SYSTEMS · PRODUCT DESIGN
+      {/* SLIDE 10: CLOSING / THANK YOU FOOTER */}
+      <footer className="relative bg-white overflow-hidden">
+        {/* Top-Right Rounded Cobalt Bar (Exact Slide 10) */}
+        <div className="pl-12 sm:pl-28 lg:pl-44">
+          <div className="h-10 sm:h-12 w-full bg-[#004AAD] rounded-bl-[24px]" />
+        </div>
+
+        {/* Corner Wave Watermarks */}
+        <TopographicWaves className="pointer-events-none absolute top-4 -left-16 w-52 h-52 text-[#EFF1F4] select-none" />
+        <TopographicWaves className="pointer-events-none absolute bottom-4 -right-16 w-52 h-52 text-[#EFF1F4] select-none" />
+
+        <div className="relative z-10 max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12 py-16 md:py-24 text-center flex flex-col items-center">
+          <div className="relative inline-block">
+            <SparkleCluster className="hidden sm:block w-12 h-12 text-[#004AAD] absolute -top-2 -right-24" />
+            <p className="font-script text-5xl sm:text-6xl md:text-7xl text-[#004AAD] leading-[1.2] pb-2">
+              Closing
             </p>
+            <p className="font-display text-[clamp(4rem,11vw,8.5rem)] leading-[0.9] uppercase text-[#004AAD] mt-2">
+              THANK YOU
+            </p>
+            <div className="flex justify-center mt-2">
+              <SwishUnderline className="w-48 sm:w-64 h-8 text-[#004AAD]" />
+            </div>
           </div>
 
-          <button
-            type="button"
-            onClick={scrollToTop}
-            onMouseEnter={() => setCursor("link")}
-            onMouseLeave={() => setCursor("default")}
-            className="group min-h-[44px] inline-flex items-center gap-3 px-4 py-2.5 border border-[#34383D] text-[#F2F0EA] hover:border-[#A6D8CD] hover:text-[#A6D8CD] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#A6D8CD]"
-          >
-            <span>BACK TO TOP</span>
-            <ArrowUp className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5" />
-          </button>
-        </footer>
-      </div>
-    </section>
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm font-semibold text-[#3A5683]">
+            <span>© 2026 BUATWEB · Buatweb.com</span>
+            <span aria-hidden="true" className="hidden sm:inline">·</span>
+            <span>Misael Imanuel Soedjak</span>
+            <button
+              type="button"
+              onClick={scrollToTop}
+              className="inline-flex items-center gap-2 min-h-[42px] px-5 py-2 rounded-full border-2 border-[#004AAD] text-[#004AAD] text-xs font-bold uppercase tracking-wider hover:bg-[#004AAD] hover:text-white transition-colors cursor-pointer"
+            >
+              <span>Back to Top</span>
+              <ArrowUp className="w-3.5 h-3.5" />
+            </button>
+          </div>
+        </div>
+
+        {/* Bottom-Left Rounded Cobalt Bar (Exact Slide 10) */}
+        <div className="pr-12 sm:pr-28 lg:pr-44">
+          <div className="h-10 sm:h-12 w-full bg-[#004AAD] rounded-tr-[24px]" />
+        </div>
+      </footer>
+    </>
   );
 }

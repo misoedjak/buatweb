@@ -1,64 +1,63 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, DM_Mono } from "next/font/google";
+import { Anton, Sacramento, Figtree } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/navigation/Header";
-import CanvasExperience from "@/components/experience/CanvasExperience";
-import SmoothScrollProvider from "@/components/layout/SmoothScrollProvider";
-import CustomCursor from "@/components/ui/CustomCursor";
 
-const spaceGrotesk = Space_Grotesk({
+const anton = Anton({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-space-grotesk",
+  weight: ["400"],
+  variable: "--font-anton",
   display: "swap",
 });
 
-const inter = Inter({
+const sacramento = Sacramento({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-inter",
+  weight: ["400"],
+  variable: "--font-sacramento",
   display: "swap",
 });
 
-const dmMono = DM_Mono({
+const figtree = Figtree({
   subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-dm-mono",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-figtree",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: {
-    default: "Misael Imanuel Soedjak — Independent Developer, AI Engineer & Founder",
-    template: "%s | Misael Imanuel Soedjak",
+    default: "BUATWEB (Buatweb.com) — Misael Imanuel Soedjak · Web Developer",
+    template: "%s | BUATWEB · Buatweb.com",
   },
   description:
-    "Engineering intelligence. Building what comes next. Full-stack developer, AI systems engineer, and founder building intelligent products, meaningful technology, and ambitious digital experiences.",
+    "BUATWEB (Buatweb.com) by Misael Imanuel Soedjak — Full-Stack Web Developer, AI Systems Engineer, and Founder building custom web apps, e-commerce platforms, EdTech systems, and AI assistants.",
   keywords: [
+    "BUATWEB",
+    "Buatweb.com",
     "Misael Imanuel Soedjak",
     "misoedjak",
+    "Web Developer Indonesia",
     "Full-Stack Developer",
     "AI Systems Engineer",
     "Nova Academy",
     "Lighthouse Suite",
-    "Creative Technologist",
-    "React Three Fiber Portfolio",
   ],
-  authors: [{ name: "Misael Imanuel Soedjak", url: "https://github.com/misoedjak" }],
+  authors: [{ name: "Misael Imanuel Soedjak", url: "https://buatweb.com" }],
   creator: "Misael Imanuel Soedjak",
   openGraph: {
-    title: "Misael Imanuel Soedjak — Engineering Intelligence. Building What Comes Next.",
+    title: "BUATWEB (Buatweb.com) — Misael Imanuel Soedjak · Web Developer",
     description:
-      "Full-stack developer, AI systems engineer, and founder building intelligent products, meaningful technology, and ambitious digital experiences.",
+      "Custom web applications, e-commerce platforms, EdTech systems, and AI workflows engineered by Misael Imanuel Soedjak.",
     type: "website",
     locale: "en_US",
-    siteName: "MISAEL®",
+    siteName: "BUATWEB",
+    url: "https://buatweb.com",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Misael Imanuel Soedjak — Independent Developer, AI Engineer & Founder",
+    title: "BUATWEB (Buatweb.com) — Misael Imanuel Soedjak · Web Developer",
     description:
-      "Full-stack developer, AI systems engineer, and founder building intelligent products, meaningful technology, and ambitious digital experiences.",
+      "Custom web applications, e-commerce platforms, EdTech systems, and AI workflows engineered by Misael Imanuel Soedjak.",
   },
 };
 
@@ -70,18 +69,24 @@ const jsonLd = {
       "@id": "#misael-soedjak",
       name: "Misael Imanuel Soedjak",
       alternateName: "misoedjak",
-      jobTitle: "Full-Stack Developer, AI Systems Engineer & Founder",
+      jobTitle: "Web Developer & Founder of BUATWEB",
+      url: "https://buatweb.com",
       email: "mailto:misael.soedjak@gmail.com",
+      worksFor: {
+        "@type": "Organization",
+        name: "BUATWEB",
+        url: "https://buatweb.com",
+      },
       sameAs: [
         "https://github.com/misoedjak",
         "https://www.linkedin.com/in/misael-soedjak-56b057261/",
       ],
       knowsAbout: [
-        "Full-Stack Software Engineering",
-        "Retrieval-Augmented Generation (RAG)",
-        "Cross-Platform Development (Flutter, Rust, Tauri)",
-        "Educational Technology & CBT Systems",
-        "Creative WebGL & Three.js Development",
+        "Full-Stack Web Development",
+        "Next.js & React",
+        "AI Assistants & RAG Systems",
+        "Educational Technology & CBT Platforms",
+        "Payment Gateway Automation (Midtrans, DOKU)",
       ],
     },
   ],
@@ -96,15 +101,15 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${spaceGrotesk.variable} ${inter.variable} ${dmMono.variable} dark`}
+      className={`${anton.variable} ${sacramento.variable} ${figtree.variable}`}
     >
       <body
         suppressHydrationWarning
-        className="bg-[#0B0D10] text-[#F2F0EA] antialiased selection:bg-[#A6D8CD] selection:text-[#0B0D10]"
+        className="bg-white text-[#0D2448] antialiased selection:bg-[#004AAD] selection:text-white"
       >
         <a
           href="#hero"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-3 focus:bg-[#A6D8CD] focus:text-[#0B0D10] focus:font-mono focus:text-xs focus:tracking-[0.18em] focus:uppercase"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-5 focus:py-3 focus:rounded-full focus:bg-[#004AAD] focus:text-white focus:text-sm focus:font-semibold"
         >
           Skip to main content
         </a>
@@ -112,12 +117,8 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <SmoothScrollProvider>
-          <CustomCursor />
-          <CanvasExperience />
-          <Header />
-          {children}
-        </SmoothScrollProvider>
+        <Header />
+        {children}
       </body>
     </html>
   );
