@@ -1,93 +1,139 @@
 "use client";
 
 import React from "react";
-import { DotMatrix, SparkleCluster } from "@/components/ui/BrandMotifs";
+import Reveal from "@/components/ui/Reveal";
+import { useLanguage } from "@/lib/i18n";
+
+const FOCUS_PILLARS = [
+  {
+    idTitle: "Pengembangan Web",
+    enTitle: "Web Development",
+    detail: "Next.js, React, TypeScript, PHP, Python",
+  },
+  {
+    idTitle: "Sistem & Integrasi",
+    enTitle: "Systems & Integrations",
+    detail: "Midtrans, DOKU, Portal Internal, SQL",
+  },
+  {
+    idTitle: "Operasional IT & Edukasi",
+    enTitle: "IT Ops & Education",
+    detail: "Infrastruktur, Pengajaran Informatika",
+  },
+] as const;
 
 export default function AboutSection() {
-  const bp = process.env.NEXT_PUBLIC_BASE_PATH || "";
+  const { lang } = useLanguage();
 
   return (
     <section
       id="about"
-      className="relative bg-white pt-6 pb-20 md:pb-24 scroll-mt-20 overflow-hidden"
+      className="relative bg-[#004AAD] text-white py-14 md:py-20 scroll-mt-20 overflow-hidden"
     >
-      {/* Full-Bleed Cobalt Royal Blue Backdrop with Bottom White Strip (Exact Slide 3) */}
-      <div className="relative bg-[#004AAD] text-white pb-16 lg:pb-24 pt-16 md:pt-20">
-        {/* Top-Right White Dot Matrix */}
-        <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12 relative">
-          <DotMatrix
-            rows={2}
-            cols={3}
-            className="hidden lg:block absolute -top-10 right-24 text-white/85"
-          />
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
-            {/* Left Column: Giant White ABOUT ME + Real Bio */}
-            <div className="lg:col-span-4 space-y-6">
-              <h2 className="font-display text-[clamp(3.4rem,7vw,5.8rem)] leading-[0.92] uppercase text-white">
-                ABOUT ME
+      <div className="max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10">
+        <Reveal>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            {/* Left Column: Heading + Grounded Identity Summary */}
+            <div className="lg:col-span-5 space-y-6">
+              <h2 className="font-display text-[clamp(2.5rem,4.8vw,4.2rem)] leading-[0.92] uppercase text-white">
+                {lang === "id" ? "PROFIL" : "PROFILE"}
               </h2>
 
-              <p className="text-base md:text-[17px] text-[#EAF2FF] leading-relaxed">
-                I&apos;m Misael Imanuel Soedjak — a full-stack web developer,
-                AI systems builder, and founder of{" "}
-                <strong className="font-bold text-white">BUATWEB (Buatweb.com)</strong>.
-                I don&apos;t just write code; I turn messy manual workflows into
-                fast, reliable digital products.
-              </p>
-
-              <p className="text-base md:text-[17px] text-[#DCEBFF] leading-relaxed">
-                My work spans live institutional school portals, automated
-                QRIS/Virtual Account checkouts, online learning platforms, and
-                role-safe AI assistants built for real users every day.
-              </p>
-            </div>
-
-            {/* Center Column: Tall Rounded Portrait Card Overlapping Bottom White Floor (Exact Slide 3) */}
-            <div className="lg:col-span-4 flex justify-center lg:-mb-36 relative z-20">
-              <div className="w-full max-w-[340px] aspect-[3/4] rounded-[34px] bg-gradient-to-b from-[#D6E7FF] via-[#BDD8FF] to-[#A4C9FF] overflow-hidden flex items-end justify-center pt-5 shadow-[0_24px_56px_rgba(0,38,94,0.28)] border-4 border-white/15">
-                <img
-                  src={`${bp}/images/misael-portrait.png`}
-                  alt="Misael Imanuel Soedjak portrait"
-                  width={543}
-                  height={968}
-                  className="h-full w-auto max-w-[90%] object-contain object-bottom"
-                />
-              </div>
-            </div>
-
-            {/* Right Column: Name, White Rule, Studio Focus, 4-Star Sparkle Row */}
-            <div className="lg:col-span-4 space-y-6 lg:pl-4">
-              <div>
-                <p className="font-sans text-2xl md:text-3xl font-extrabold uppercase tracking-tight leading-tight text-white">
-                  MISAEL
-                  <br />
-                  SOEDJAK
+              <div className="space-y-1.5 pt-1">
+                <p className="font-sans text-xl sm:text-2xl font-extrabold tracking-tight text-white">
+                  Misael Imanuel Soedjak
                 </p>
-                <p className="text-sm font-semibold text-[#97C3FF] mt-1">
-                  Founder · Buatweb.com
+                <p className="text-sm font-semibold text-[#97C3FF]">
+                  {lang === "id"
+                    ? "IT Web Developer · Staf IT · Pengajar Informatika"
+                    : "IT Web Developer · IT Staff · Informatics Educator"}
                 </p>
               </div>
 
-              <div className="w-full h-[2px] bg-white/90" />
+              <div className="w-full h-[1px] bg-white/25" />
 
-              <p className="text-base text-[#EAF2FF] leading-relaxed">
-                Focused on full-stack web engineering (Next.js, React,
-                TypeScript, PHP, Python), EdTech &amp; CBT systems, Midtrans/DOKU
-                payment automation, and permission-aware AI assistants.
+              <dl className="grid grid-cols-2 gap-4 text-sm">
+                <div>
+                  <dt className="text-xs font-semibold uppercase tracking-wider text-[#97C3FF]">
+                    Studio
+                  </dt>
+                  <dd className="font-bold text-white mt-0.5">
+                    BUATWEB (Buatweb.com)
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-xs font-semibold uppercase tracking-wider text-[#97C3FF]">
+                    {lang === "id" ? "Domisili" : "Location"}
+                  </dt>
+                  <dd className="font-bold text-white mt-0.5">Indonesia</dd>
+                </div>
+                <div className="col-span-2">
+                  <dt className="text-xs font-semibold uppercase tracking-wider text-[#97C3FF]">
+                    {lang === "id" ? "Layanan" : "Services"}
+                  </dt>
+                  <dd className="font-medium text-[#EAF2FF] mt-0.5">
+                    {lang === "id"
+                      ? "Website & aplikasi custom sesuai kebutuhan bisnis maupun institusi"
+                      : "Custom websites & web applications tailored for businesses and institutions"}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            {/* Right Column: Natural, Human Bio + 3 Clean Focus Pillars */}
+            <div className="lg:col-span-7 space-y-6 lg:pt-2">
+              <p className="text-base sm:text-lg text-white leading-relaxed">
+                {lang === "id" ? (
+                  <>
+                    Saya Misael Imanuel Soedjak, seorang IT Web Developer, Staf
+                    IT, dan Pengajar Informatika yang juga mendirikan{" "}
+                    <strong className="font-bold text-white">
+                      Buatweb.com
+                    </strong>
+                    . Sehari-hari saya terbiasa menangani teknologi dari dua
+                    sisi: membangun sistem web yang rapi sekaligus memastikan
+                    operasional dan penggunaannya berjalan lancar di lapangan.
+                  </>
+                ) : (
+                  <>
+                    I&apos;m Misael Imanuel Soedjak, an IT Web Developer, IT
+                    Staff, and Informatics Educator who also founded{" "}
+                    <strong className="font-bold text-white">
+                      Buatweb.com
+                    </strong>
+                    . My daily work bridges both sides of technology: building
+                    dependable web systems while ensuring smooth day-to-day
+                    operations and real adoption.
+                  </>
+                )}
               </p>
 
-              <SparkleCluster
-                variant="row"
-                className="w-36 h-9 text-white pt-1"
-              />
+              <p className="text-base text-[#DCEBFF] leading-relaxed">
+                {lang === "id"
+                  ? "Berbagai proyek yang sudah saya kerjakan mencakup portal akademik sekolah, toko online dengan pembayaran otomatis, platform belajar, hingga aplikasi operasional tim. Melalui Buatweb.com, saya membantu bisnis maupun organisasi mewujudkan website dan aplikasi sesuai request mereka."
+                  : "My shipped work spans school academic portals, automated online stores, learning platforms, and internal operations apps. Through Buatweb.com, I help businesses and organizations build custom websites and applications tailored to their exact request."}
+              </p>
+
+              {/* Clean 3-Column Focus Strip */}
+              <div className="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-white/25">
+                {FOCUS_PILLARS.map((pillar) => (
+                  <div
+                    key={pillar.enTitle}
+                    className="rounded-2xl bg-white/8 hover:bg-white/14 transition-colors p-4 space-y-1"
+                  >
+                    <p className="text-sm font-extrabold text-white">
+                      {lang === "id" ? pillar.idTitle : pillar.enTitle}
+                    </p>
+                    <p className="text-xs text-[#DCEBFF] leading-relaxed">
+                      {pillar.detail}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
-
-      {/* White Floor Below the Blue Band to Let Center Portrait Overlap Cleanly */}
-      <div className="hidden lg:block h-16 bg-white" />
     </section>
   );
 }

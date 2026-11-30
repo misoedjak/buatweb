@@ -12,10 +12,10 @@ export const CAPABILITIES: CapabilityItem[] = [
   },
   {
     number: "02",
-    title: "AI Assistants & Workflow Automation",
-    deliverable: "Custom RAG Chatbots · Document Search · Process Automation",
+    title: "Internal Portals & Workflow Automation",
+    deliverable: "Custom Admin Portals · Document Search · Process Automation",
     description:
-      "Private AI assistants trained on your company's real documents (RAG), plus automated pipelines that eliminate repetitive spreadsheet and admin work.",
+      "Role-based internal portals and automated data pipelines that eliminate repetitive spreadsheet and administrative work.",
     clientOutcome: "Cut hours of manual lookup and administrative busywork while keeping your company data secure and role-protected.",
     clusterFocus: ["cluster-lighthouse", "cluster-cab-ops"],
   },
@@ -85,12 +85,12 @@ export const EXPERIENCES: ExperienceItem[] = [
     technologies: ["React 18", "TypeScript", "FastAPI", "Flask", "Python", "SQLAlchemy", "Pandas"],
   },
   {
-    role: "Informatics Educator & School Operator",
+    role: "Informatics Educator & IT Staff",
     organization: "Sekolah Citra Anak Bangsa",
-    period: "Present",
+    period: "2023–Present",
     location: "Indonesia · Education & Technical Mentorship",
     highlights: [
-      "Designed practical K–12 programming and computational thinking curricula teaching students Python, Scratch, and web development.",
+      "Designed practical programming and computational thinking curricula covering Python, algorithmic logic, and modern web development.",
       "Mentored 7 fellow teachers through the Indonesian government's PPG professional certification program, successfully securing their monthly stipends.",
       "Managed institutional Dapodik data operations and digital infrastructure.",
     ],
@@ -159,15 +159,15 @@ export const TOOLKIT_GROUPS: ToolkitGroup[] = [
   },
   {
     index: "05",
-    category: "AI Systems & Automation",
-    description: "Document-grounded AI assistants, workflow bots, and automated data extraction pipelines.",
+    category: "Workflow Automation & Data",
+    description: "Automated data extraction pipelines, role-based internal tools, and scheduled background jobs.",
     items: [
-      "RAG (Retrieval-Augmented Generation)",
-      "Vector Search",
-      "AI Agent Workflows",
-      "Prompt Engineering",
-      "Puppeteer Automation",
+      "Python Automation",
       "Pandas Data Pipelines",
+      "Puppeteer Browser Automation",
+      "Role-Based Access Control (RBAC)",
+      "Indexed Document Search",
+      "Scheduled Batch Jobs",
     ],
   },
   {

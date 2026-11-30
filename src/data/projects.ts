@@ -5,16 +5,16 @@ export const PROJECTS: ProjectItem[] = [
     number: "01",
     slug: "lighthouse-suite",
     title: "LIGHTHOUSE SUITE",
-    category: "AI Workspace · Mobile & Web App",
-    role: "Lead Systems & AI Architect",
+    category: "Team Workspace · Mobile & Web App",
+    role: "Lead Systems Architect",
     year: "2026",
     projectStatus: "Multi-Platform Product Suite",
     audience: "Organizations, Teams & Operations Leaders",
-    headline: "Intelligence, connected.",
+    headline: "Operations, connected.",
     description:
-      "An all-in-one workspace app for mobile and web that unites team scheduling, presentation planning, and an AI assistant that answers questions using only verified internal documents.",
+      "An all-in-one workspace app for mobile and web that unites team scheduling, presentation planning, and fast role-based search across verified internal documents.",
     problemSolved:
-      "Replaces scattered calendars, slide decks, and unreliable AI chatbots with one fast, offline-capable workspace where every team member only sees what their role permits.",
+      "Replaces scattered calendars, slide decks, and disconnected folders with one fast, offline-capable workspace where every team member only sees what their role permits.",
     technologies: [
       "Flutter",
       "Dart",
@@ -27,7 +27,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     coreFeatures: [
       "Unified Mobile & Web App (Flutter) with instant offline-ready speed",
-      "Smart AI Knowledge Assistant grounded in verified internal documents (RAG)",
+      "Indexed Internal Knowledge Search grounded in verified organizational documents",
       "Role-Based Access Control so team members only access authorized data",
       "Interactive Schedule Planner & Presentation Deck Builder",
       "Dedicated Web Admin Dashboard for managing users, roles, and content",
@@ -38,41 +38,41 @@ export const PROJECTS: ProjectItem[] = [
     accentColor: "#A6D8CD",
     visuals: [
       {
-        src: "/images/projects/lighthouse/home-dark.png",
-        title: "Unified Workspace Dashboard (Dark Theme)",
+        src: "/images/projects/lighthouse/onboarding-step1.png",
+        title: "Onboarding Step 1 · Pemilihan Peran Tim",
         caption:
-          "Real product screen showing a team member's daily schedule, active assignments, and quick-access workspace tools in one calm view.",
+          "Alur onboarding personalisasi peran (Pastor, Administrator, Board Member, Ministry Leader, Volunteer, Member) dengan antarmuka gelap khas Lighthouse.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/lighthouse/planner-dark.png",
-        title: "Team Schedule & Assignment Planner",
+        src: "/images/projects/lighthouse/onboarding-step2.png",
+        title: "Onboarding Step 2 · Profil Komunitas",
         caption:
-          "Real product screen for coordinating team events, assigning roles, and tracking readiness without spreadsheet chaos.",
+          "Langkah penyesuaian profil komunitas dan preferensi workspace saat pengguna baru bergabung.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/lighthouse/sermon-deck-dark.png",
-        title: "Live Presentation & Slide Deck Builder",
+        src: "/images/projects/lighthouse/onboarding-step3.jpg",
+        title: "Onboarding Step 3 · Personalisasi Tujuan Workspace",
         caption:
-          "Real product screen allowing speakers and teams to build, organize, and preview presentation slides right inside the app.",
+          "Pilihan kebutuhan utama pengguna untuk menyesuaikan dashboard, jadwal pelayanan, materi, dan komunikasi tim.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/lighthouse/planner-context.png",
-        title: "Role-Based Task Inspector & Permissions",
+        src: "/images/projects/lighthouse/bible-reader.png",
+        title: "Integrated Bible Reader & Scripture Search",
         caption:
-          "Real product screen showing granular assignment details and role-specific permissions.",
+          "Antarmuka pembaca Alkitab bawaan dengan pencarian ayat cepat, navigasi bab, dan tampilan gelap yang nyaman dibaca.",
         type: "authentic-capture",
       },
     ],
     caseStudy: {
       introduction:
-        "Lighthouse Suite was built for organizations that need a single, reliable place to plan events, coordinate team schedules, prepare presentation decks, and search internal knowledge—across both mobile phones and desktop browsers.",
+        "Lighthouse Suite was built for organizations that need a single, reliable place to plan events, coordinate team schedules, prepare presentation decks, and search internal knowledge across both mobile phones and desktop browsers.",
       problemOrOpportunity:
-        "Teams coordinating complex weekly operations often juggle four or five disconnected apps—one for schedules, another for slides, another for chat, and generic AI tools that either hallucinate answers or accidentally expose sensitive leadership documents.",
+        "Teams coordinating complex weekly operations often juggle four or five disconnected apps: one for schedules, another for slides, another for chat, and scattered document folders where sensitive leadership files are hard to manage safely.",
       engineeringApproach:
-        "We designed a three-part ecosystem: (1) A cross-platform Flutter app for iOS, Android, and Web powered by a local WebAssembly SQLite database so screens load instantaneously; (2) A guarded AI Knowledge Assistant (RAG) that checks a user's role permissions before retrieving answers from internal documents; and (3) Spaces-Admin, a dedicated web control center for administrators.",
+        "We designed a three-part ecosystem: (1) A cross-platform Flutter app for iOS, Android, and Web powered by a local WebAssembly SQLite database so screens load instantaneously; (2) A permission-aware internal search engine that checks a user's role before retrieving internal documents; and (3) Spaces-Admin, a dedicated web control center for administrators.",
       architectureLayers: [
         {
           layer: "01 / USER EXPERIENCE (MOBILE & WEB)",
@@ -81,10 +81,10 @@ export const PROJECTS: ProjectItem[] = [
             "Single codebase running natively on mobile and web with an embedded WebAssembly SQLite worker so schedules and slides open with zero loading spinners.",
         },
         {
-          layer: "02 / AI KNOWLEDGE ASSISTANT",
-          component: "Permission-Aware RAG Engine",
+          layer: "02 / INTERNAL KNOWLEDGE SEARCH",
+          component: "Permission-Aware Document Engine",
           specification:
-            "Routes user questions through a strict query map and role-based access filter so the AI only cites approved, accurate organizational documents.",
+            "Routes user queries through a strict role-based access filter so team members only retrieve approved, accurate organizational documents.",
         },
         {
           layer: "03 / ADMIN CONTROL CENTER",
@@ -98,7 +98,7 @@ export const PROJECTS: ProjectItem[] = [
           metric: "3 Apps in 1",
           label: "Complete Ecosystem",
           context:
-            "Mobile/Web Workspace App, Guarded AI Assistant, and Admin Control Portal working seamlessly together.",
+            "Mobile/Web Workspace App, Role-Safe Document Engine, and Admin Control Portal working seamlessly together.",
         },
         {
           metric: "Instant Load",
@@ -108,9 +108,9 @@ export const PROJECTS: ProjectItem[] = [
         },
         {
           metric: "100% Role-Safe",
-          label: "Guarded AI Answers",
+          label: "Guarded Access Control",
           context:
-            "Every AI response is filtered by the user's role permissions before retrieving internal knowledge.",
+            "Every document lookup is filtered by the user's role permissions before displaying internal records.",
         },
       ],
       visualMode: "knowledge-graph",
@@ -149,35 +149,57 @@ export const PROJECTS: ProjectItem[] = [
       "Automatic Discord Community Sync that grants private mentoring roles upon enrollment",
       "Self-Healing Database Engine that updates tables automatically without site downtime",
     ],
+    liveUrl: "https://www.nova-acadamy.com/",
     clusterId: "cluster-nova",
     clusterCoordinates: [2.9, 1.2, 0.4],
     accentColor: "#A6C5E4",
     visuals: [
       {
-        src: "/images/projects/nova/curriculum.jpg",
-        title: "Structured 10-Chapter Mathematics Curriculum",
+        src: "/images/projects/nova/live-hero.png",
+        title: "Nova Academy Landing Page (nova-acadamy.com)",
         caption:
-          "Students progress from foundational Number Theory and Logic to Graph Theory and Trees with clear mastery milestones.",
+          "Halaman utama Nova Academy yang menampilkan modul terstruktur, quiz pembahasan, kelas Discord live, dan video pembelajaran.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/nova/liveclass.jpg",
-        title: "Integrated Discord Mentoring & Student Support",
+        src: "/images/projects/nova/dashboard.jpg",
+        title: "Dashboard Siswa & Progres Belajar",
         caption:
-          "Enrolled students automatically receive verified Discord roles for direct Q&A and exam preparation support.",
+          "Ringkasan progres belajar siswa, lanjutkan materi terakhir, jadwal quiz berikutnya, integrasi akun Discord, dan upgrade paket Mastery.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/nova/flexible.jpg",
-        title: "On-Demand CBT Practice & Answer Breakdowns",
+        src: "/images/projects/nova/materi.jpg",
+        title: "Kurikulum Bab & Akses Mastery Gating",
         caption:
-          "Interactive quizzes grade answers immediately and explain the exact mathematical reasoning behind every question.",
+          "Struktur Part 1 Fondasi Diskrit dengan Bab 1 Free Preview, Bab 2–5 terkunci untuk paket Mastery, serta ringkasan dan pembaca modul PDF.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/nova/jadwal.jpg",
+        title: "Kalender Jadwal Quiz & Kelas Discord",
+        caption:
+          "Kalender bulanan interaktif untuk jadwal kelas Discord live dan sesi quiz (zona waktu WIB) lengkap dengan fitur cetak jadwal.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/nova/quiz-list.jpg",
+        title: "Daftar Quiz CBT & Filter Mata Pelajaran",
+        caption:
+          "Antarmuka pencarian dan pemilihan quiz CBT terstruktur dengan status ketuntasan dan kontrol pembukaan bab bertahap.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/nova/riwayat-nilai.jpg",
+        title: "Riwayat Nilai & Analitik Capaian Siswa",
+        caption:
+          "Rekam jejak seluruh percobaan quiz lengkap dengan total percobaan, nilai terbaru, nilai tertinggi, rata-rata, dan filter mata pelajaran.",
         type: "authentic-capture",
       },
     ],
     caseStudy: {
       introduction:
-        "Nova Academy is an educational startup I founded and engineered to help university students conquer Discrete Mathematics—one of Computer Science's toughest foundational subjects—through structured reading modules, interactive computer-based testing (CBT), and direct mentor support.",
+        "Nova Academy is an educational startup I founded and engineered to help university students conquer Discrete Mathematics, one of Computer Science's toughest foundational subjects, through structured reading modules, interactive computer-based testing (CBT), and direct mentor support.",
       problemOrOpportunity:
         "Students buying standard video courses often skim chapters without practicing, then fail their university exams. On the business side, manual bank-transfer verification and manual student onboarding create frustrating delays for learners eager to start studying.",
       engineeringApproach:
@@ -236,7 +258,7 @@ export const PROJECTS: ProjectItem[] = [
     audience: "Concert Promoters, Corporate Event Planners & Brands",
     headline: "Where production meets interaction.",
     description:
-      "An interactive showcase and real-time stage configurator built for a premier event production partnership—allowing corporate and festival clients to customize stage sizes, lighting rigs, sound systems, and LED video walls directly in their browser.",
+      "An interactive showcase and real-time stage configurator built for a premier event production partnership, allowing corporate and festival clients to customize stage sizes, lighting rigs, sound systems, and LED video walls directly in their browser.",
     problemSolved:
       "Event production agencies usually send static PDF brochures that fail to convey the scale and energy of live staging. This platform turns a passive brochure into an interactive 'Experience Designer' that captures high-intent client leads.",
     technologies: [
@@ -254,29 +276,37 @@ export const PROJECTS: ProjectItem[] = [
       "Unified Dual-Brand Identity uniting Maganta Kreasi (Creative) and Creo Production (Technical)",
       "Fast, zero-bloat vanilla JavaScript engineering for instant mobile & desktop loading",
     ],
+    liveUrl: "https://magantakreasi.com/",
     clusterId: "cluster-maganta",
     clusterCoordinates: [-2.4, -1.5, 1.1],
     accentColor: "#F2F0EA",
     visuals: [
       {
-        src: "/images/projects/maganta/festival_stage.jpg",
-        title: "Festival Main Stage Production",
+        src: "/images/projects/maganta/live-hero.png",
+        title: "Maganta Kreasi Official Hero (magantakreasi.com)",
         caption:
-          "Large-scale outdoor festival staging with dual line-array sound towers, synchronized beam lighting, and high-brightness LED walls.",
+          "Tampilan utama magantakreasi.com dengan latar video produksi, navigasi dwibahasa ID/EN, dan tombol pemesanan langsung.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/maganta/exhibition_booth.jpg",
-        title: "Custom Corporate Exhibition Pavilion",
+        src: "/images/projects/maganta/live-workshop.png",
+        title: "Tentang Workshop In-House",
         caption:
-          "Bespoke architectural booth fabrication and ambient brand lighting for major trade exhibitions.",
+          "Bagian profil workshop fabrikasi in-house Maganta Kreasi dengan kolase proses produksi nyata.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/maganta/corporate_seminar.jpg",
-        title: "Executive Gala & Conference Staging",
+        src: "/images/projects/maganta/live-rental.png",
+        title: "Katalog Penyewaan Alat & Pendukung Event",
         caption:
-          "Panoramic widescreen LED videotron backdrop and precision audio engineering for corporate summits.",
+          "Katalog sewa perlengkapan event interaktif dengan spesifikasi, foto produk, dan estimasi harga transparan.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/maganta/live-portfolio.png",
+        title: "Cakupan Produksi & Layanan Event",
+        caption:
+          "Daftar layanan produksi mulai dari Event Branding, Custom Exhibition Booth, Custom Stage, hingga Decorative Installation.",
         type: "authentic-capture",
       },
     ],
@@ -284,7 +314,7 @@ export const PROJECTS: ProjectItem[] = [
       introduction:
         "Maganta Kreasi (creative event direction) and Creo Production (sound, lighting, rigging, and LED videotron engineering) needed a flagship digital presence that immediately proved their technical sophistication to festival promoters and corporate brands.",
       problemOrOpportunity:
-        "When corporate clients plan a gala seminar, exhibition booth, or music festival, they struggle to visualize how stage dimensions, lighting moods, and LED screen configurations come together—leading to slow back-and-forth sales calls.",
+        "When corporate clients plan a gala seminar, exhibition booth, or music festival, they struggle to visualize how stage dimensions, lighting moods, and LED screen configurations come together, leading to slow back-and-forth sales calls.",
       engineeringApproach:
         "Instead of a standard agency template, we built an immersive, theater-inspired digital experience featuring an interactive 'Experience Designer' configurator. Visitors can switch between event types (Festival Stage, Exhibition Pavilion, Corporate Gala), toggle lighting and LED wall setups, and explore verified production photography over a custom 60fps cursor-reactive canvas.",
       architectureLayers: [
@@ -368,17 +398,81 @@ export const PROJECTS: ProjectItem[] = [
     accentColor: "#A6D8CD",
     visuals: [
       {
-        title: "Interactive CAB Online Bookstore Checkout Preview",
+        src: "/images/projects/cab/bookstore-student-catalog.jpg",
+        title: "Halaman Katalog Siswa (CAB Store)",
         caption:
-          "Interactive simulation of the parent grade-bundle selector, Midtrans QRIS/VA checkout flow, and automated order status.",
-        type: "interactive-architecture",
+          "Antarmuka pemesanan buku untuk orang tua dan siswa dengan aturan buku paket, daftar pilihan wajib/opsional, dan keranjang belanja.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-student-history.png",
+        title: "Riwayat Transaksi Orang Tua & Siswa",
+        caption:
+          "Pelacakan status pesanan otomatis (Semua, Menunggu, Cicilan, Lunas, Dibatalkan) lengkap dengan ringkasan transaksi.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-catalog.jpg",
+        title: "Admin Panel · Katalog Produk per Kelas",
+        caption:
+          "Pengelolaan katalog buku per tingkat kelas, status wajib/opsional, impor Excel (.xlsx), dan deteksi duplikasi nama buku.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-policies.png",
+        title: "Admin Panel · Kebijakan Kelas & Pengecualian",
+        caption:
+          "Pengaturan item wajib per jenjang kelas serta pengelolaan daftar pengecualian siswa tertentu.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-orders.jpg",
+        title: "Admin Panel · Manajemen Pesanan",
+        caption:
+          "Pemantauan arus transaksi, filter tingkat kelas, status pembayaran, bukti transfer, dan ekspor laporan Excel.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-recap.png",
+        title: "Admin Panel · Rekap Pesanan per Kelas",
+        caption:
+          "Ringkasan agregat jumlah buku yang dipesan per kelas (Total, Lunas, Belum Lunas) lengkap dengan cetak laporan guru.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-matrix.png",
+        title: "Admin Panel · Matriks Pesanan Siswa",
+        caption:
+          "Tampilan matriks siswa vs. buku per kelas seperti format rekap sekolah yang siap diekspor ke Excel.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-ops.jpg",
+        title: "Admin Panel · Operasional & Penerbit Buku",
+        caption:
+          "Pemantauan kedatangan buku dari penerbit, retur, kebutuhan siswa, dan pelacakan tagihan dalam satu lembar kerja.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-new-students.png",
+        title: "Admin Panel · Pendaftaran Murid Baru",
+        caption:
+          "Pengelolaan murid baru yang mendaftar sebelum memiliki NIS resmi sekaligus penautan ke sistem pembayaran.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/bookstore-admin-split.png",
+        title: "Admin Panel · Pengaturan Split Payment (Cicilan)",
+        caption:
+          "Pemberian akses cicilan terjadwal untuk orang tua maupun murid baru langsung dari panel admin.",
+        type: "authentic-capture",
       },
     ],
     caseStudy: {
       introduction:
         "CAB Online Bookstore (`store.citraanakbangsa.com`) is a dedicated e-commerce platform I engineered for Sekolah Citra Anak Bangsa so hundreds of parents can purchase their children's required textbooks and school supplies online in minutes.",
       problemOrOpportunity:
-        "Every new school year, hundreds of parents had to fill out paper book lists, transfer money manually, and send WhatsApp screenshots to school staff—creating massive verification backlogs and inventory mix-ups.",
+        "Every new school year, hundreds of parents had to fill out paper book lists, transfer money manually, and send WhatsApp screenshots to school staff, creating massive verification backlogs and inventory mix-ups.",
       engineeringApproach:
         "I built a modern full-stack e-commerce web application using React 18, TypeScript, and Vite on the frontend paired with a high-speed Python FastAPI and SQLAlchemy backend. By integrating Midtrans payment webhooks directly into the order database, parent payments via QRIS or Virtual Account are verified automatically in seconds and immediately queued for school pickup.",
       architectureLayers: [
@@ -435,7 +529,7 @@ export const PROJECTS: ProjectItem[] = [
     audience: "100% of Elementary & Middle School Teachers & Principals",
     headline: "From raw scores to official report cards in one click.",
     description:
-      "The official academic grading and electronic report card platform for Sekolah Citra Anak Bangsa (eraport.citraanakbangsa.com)—used by 100% of elementary and middle school teachers to input scores, calculate final grades, and generate standardized semester report cards.",
+      "The official academic grading and electronic report card platform for Sekolah Citra Anak Bangsa (eraport.citraanakbangsa.com), used by 100% of elementary and middle school teachers to input scores, calculate final grades, and generate standardized semester report cards.",
     problemSolved:
       "Teachers previously spent weeks at the end of every semester copying grades between broken Excel formulas and Word templates. E-Raport centralizes all subject scores, homeroom notes, and attendance into one error-free web portal.",
     technologies: [
@@ -462,17 +556,67 @@ export const PROJECTS: ProjectItem[] = [
     accentColor: "#A6C5E4",
     visuals: [
       {
-        title: "Interactive E-Raport Teacher Grading & Report Card Preview",
+        src: "/images/projects/cab/eraport-dashboard.png",
+        title: "Dashboard Akademik & Rangkuman Nilai Siswa",
         caption:
-          "Interactive simulation of the teacher subject score input, automatic predicate calculation, and homeroom report card generator.",
-        type: "system-simulation",
+          "Ringkasan operasional semester aktif, daftar mata pelajaran, muatan lokal, ekstrakurikuler, dan pemantauan capaian belajar per kelas.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/eraport-leger.png",
+        title: "Leger Nilai & Rekap Peringkat Kelas",
+        caption:
+          "Rekapitulasi nilai akhir seluruh mata pelajaran per kelas dengan filter pencarian cepat dan ekspor Excel otomatis.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/eraport-input-nilai.png",
+        title: "Input Nilai Mata Pelajaran & Impor Template",
+        caption:
+          "Antarmuka pengisian nilai guru dengan penyimpanan otomatis, unduh template, dan impor massal tanpa formula rusak.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/eraport-kehadiran.jpg",
+        title: "Sinkronisasi Kehadiran RFID & Catatan Wali Kelas",
+        caption:
+          "Rekap kehadiran siswa otomatis dari tap kartu RFID digabung dengan pencatatan sakit, izin, dan komentar wali kelas untuk rapor.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/eraport-kokurikuler.png",
+        title: "Penilaian Kokurikuler & Profil Karakter",
+        caption:
+          "Penilaian terstruktur aspek kewarganegaraan, penalaran kritis, kolaborasi, dan sikap untuk melengkapi rapor kurikulum.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/eraport-cetak-pdf.png",
+        title: "Unduh & Cetak Rapor PDF / ASTS",
+        caption:
+          "Pencetakan rapor semester dan rapor ASTS dalam format PDF standar sekolah lengkap dengan pengecekan kelengkapan nilai per kelas.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/eraport-master-data.png",
+        title: "Master Data & Kenaikan Kelas Otomatis",
+        caption:
+          "Pengelolaan tahun akademik, periode rapor, data guru/mapel, serta fitur kenaikan kelas massal saat pergantian tahun ajaran.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/eraport-pengaturan.png",
+        title: "Pengaturan Tema & Preferensi Akun Guru",
+        caption:
+          "Kustomisasi warna tema antarmuka dan mode terang/gelap yang tersimpan otomatis per akun guru di setiap perangkat.",
+        type: "authentic-capture",
       },
     ],
     caseStudy: {
       introduction:
         "CAB E-Raport (`eraport.citraanakbangsa.com`) is a mission-critical academic web application I built for Sekolah Citra Anak Bangsa to digitize the entire student grading and semester report card workflow.",
       problemOrOpportunity:
-        "Before E-Raport, subject teachers emailed separate Excel spreadsheets to homeroom teachers, who then had to manually merge scores, fix broken formulas, and format print layouts—causing stressful late nights every semester.",
+        "Before E-Raport, subject teachers emailed separate Excel spreadsheets to homeroom teachers, who then had to manually merge scores, fix broken formulas, and format print layouts, causing stressful late nights every semester.",
       engineeringApproach:
         "I engineered a centralized web portal using React, TypeScript, and Tailwind CSS on the frontend with a Python Flask and SQLAlchemy backend. Subject teachers log in from any laptop or tablet to enter formative and summative scores; the backend automatically computes weighted averages and competency descriptions, allowing homeroom teachers to review and print official report cards immediately.",
       architectureLayers: [
@@ -521,33 +665,31 @@ export const PROJECTS: ProjectItem[] = [
   {
     number: "06",
     slug: "cab-payroll-portal",
-    title: "CAB BCA PAYROLL & SCHOOL PORTAL",
-    category: "FinTech Automation · Institutional Web Portal",
-    role: "Full-Stack Developer & Systems Operator",
+    title: "CITRA ANAK BANGSA SCHOOL PROFILE",
+    category: "School Profile · Official Website",
+    role: "Web Developer & Digital Maintainer",
     year: "2023–2026",
-    projectStatus: "Live Institutional Infrastructure",
-    audience: "School Finance Office, HR, Staff & Prospective Families",
-    headline: "Days of payroll and school admin reduced to minutes.",
+    projectStatus: "Live Official Website",
+    audience: "Prospective Families, Parents, Students & School Community",
+    headline: "Official digital profile and information hub for Sekolah Citra Anak Bangsa.",
     description:
-      "Two core operational systems built for Sekolah Citra Anak Bangsa: (1) A Python & Pandas BCA Multi-Payroll automation engine that turns staff attendance and allowances into bank-ready salary files, and (2) the official school website & admissions hub (citraanakbangsa.com).",
+      "Official school profile website (citraanakbangsa.com) presenting Sekolah Citra Anak Bangsa's vision and mission, PG-TK to SMPK academic programs, SPMB admissions, school agenda, and direct access to parent and student portals.",
     problemSolved:
-      "Finance staff previously spent days manually calculating attendance deductions, teaching allowances, and re-typing employee bank numbers for monthly salary transfers. The payroll engine automates the entire calculation and bank-file export in seconds.",
+      "Gives prospective families and parents one clear, bilingual digital reference for school accreditation, curriculum, admissions schedules, and links to E-Raport, SIAK, and the online bookstore.",
     technologies: [
-      "Python",
-      "Pandas",
-      "OpenPyXL",
-      "WordPress",
-      "PHP",
-      "JavaScript",
-      "Custom CSS",
-      "Dapodik Operations",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Bilingual ID / EN",
+      "Responsive UI",
+      "SEO Optimization",
     ],
     coreFeatures: [
-      "BCA Multi-Payroll Generator converting raw attendance & allowance logs into bank upload files",
-      "Automatic validation of staff bank account numbers, tax/deduction rules, and teaching incentives",
-      "Reduced monthly finance payroll preparation from days of spreadsheet work to minutes",
-      "Official School Website (citraanakbangsa.com) serving as the public admissions & parent hub",
-      "End-to-end institutional Dapodik data management and PPG teacher certification mentorship",
+      "Official school profile covering vision, mission, values, and educational commitments",
+      "Complete academic division overview for PG-TK, SDK, and SMPK",
+      "Dedicated SPMB admissions information with WhatsApp inquiry integration",
+      "Bilingual Indonesian & English switcher for parents and prospective families",
+      "Central gateway linking directly to CBT Online, SIAK, E-Raport, and CAB Store",
     ],
     liveUrl: "https://citraanakbangsa.com",
     clusterId: "cluster-cab-ops",
@@ -555,57 +697,228 @@ export const PROJECTS: ProjectItem[] = [
     accentColor: "#AEB8C1",
     visuals: [
       {
-        title: "Interactive BCA Payroll Pipeline & School Portal Preview",
+        src: "/images/projects/cab/portal-hero.png",
+        title: "Website Resmi Sekolah Citra Anak Bangsa (citraanakbangsa.com)",
         caption:
-          "Interactive simulation of how raw staff attendance and allowance data is transformed into a validated BCA Multi-Payroll transfer batch.",
-        type: "interactive-architecture",
+          "Halaman utama profil resmi Sekolah Citra Anak Bangsa dengan informasi pendaftaran, navigasi bilingual ID/EN, dan akses portal sekolah.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/portal-pillars.png",
+        title: "Visi, Misi, & Profil Sekolah",
+        caption:
+          "Bagian profil resmi yang memaparkan visi, misi, serta nilai pendidikan holistik Sekolah Citra Anak Bangsa.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/portal-levels.png",
+        title: "Jenjang Pendidikan (PG-TK, SDK, SMPK)",
+        caption:
+          "Tampilan informasi jenjang pendidikan lengkap dari Playgroup & TK hingga SD dan SMP dalam satu komunitas belajar.",
+        type: "authentic-capture",
       },
     ],
     caseStudy: {
       introduction:
-        "Beyond the bookstore and grading system, I engineered the financial and public web backbone of Sekolah Citra Anak Bangsa: an automated BCA Multi-Payroll processing pipeline for the finance office and the official school website (`citraanakbangsa.com`).",
+        "Citra Anak Bangsa School Profile (citraanakbangsa.com) is the official public website and information center for Sekolah Citra Anak Bangsa, designed to introduce the school's identity, academic levels, and admissions process to parents and prospective families.",
       problemOrOpportunity:
-        "Every month, the school finance team had to cross-reference staff attendance logs, overtime, homeroom allowances, and deductions across multiple spreadsheets, then manually format rows for BCA corporate banking—a slow process prone to human typing errors.",
+        "Prospective parents searching for school details needed an organized, mobile-friendly website where vision, academic divisions (PG-TK, SDK, SMPK), event agendas, and admission contacts are easy to read without digging through social media posts.",
       engineeringApproach:
-        "I developed a custom Python data pipeline using Pandas and OpenPyXL that ingests attendance and allowance records, applies exact institutional salary rules, verifies account integrity, and exports a ready-to-upload BCA Multi-Payroll batch file. Alongside this, I built and maintained `citraanakbangsa.com` to serve prospective parents and connect seamlessly with the school's E-Raport and Bookstore portals.",
+        "Designed and built a clean, responsive bilingual website (Indonesian and English) with clear visual hierarchy across school profile, academic divisions, agenda, gallery, and admissions, while serving as a unified launchpad into CBT Online, SIAK, E-Raport, and the school bookstore.",
       architectureLayers: [
         {
-          layer: "01 / ATTENDANCE & ALLOWANCE INGESTION",
-          component: "Python + Pandas Data Engine",
+          layer: "01 / SCHOOL PROFILE & IDENTITY",
+          component: "Vision, Mission & Academic Divisions (PG-TK, SDK, SMPK)",
           specification:
-            "Reads monthly staff attendance logs, teaching hours, and role allowances while flagging any missing data automatically.",
+            "Presents core school values, educational stages, and community highlights in a structured, parent-friendly layout.",
         },
         {
-          layer: "02 / BCA MULTI-PAYROLL COMPILER",
-          component: "Automated Bank Batch Exporter (OpenPyXL)",
+          layer: "02 / ADMISSIONS & COMMUNICATION",
+          component: "SPMB Hub, Agenda & Direct WhatsApp Support",
           specification:
-            "Applies institutional salary rules and outputs formatted, checksum-verified files ready for direct upload to BCA KlikBisnis.",
+            "Guides prospective families through registration details, school calendars, and direct administrative contact.",
         },
         {
-          layer: "03 / PUBLIC DIGITAL FRONT DOOR",
-          component: "Official School Website (citraanakbangsa.com)",
+          layer: "03 / DIGITAL ECOSYSTEM GATEWAY",
+          component: "Unified School Portal Navigation (citraanakbangsa.com)",
           specification:
-            "Central information hub for prospective families, academic programs, admissions, and parent portal links.",
+            "Connects public visitors and existing parents directly to CBT Online, SIAK, E-Raport, and CAB Store.",
         },
       ],
       verifiedOutcomes: [
         {
-          metric: "Minutes",
-          label: "Monthly Payroll Prep",
+          metric: "3 Jenjang",
+          label: "PG-TK, SDK & SMPK",
           context:
-            "Replaced days of manual spreadsheet cross-checking with an automated Python/Pandas pipeline.",
+            "Clear academic profile showcasing every educational stage of Sekolah Citra Anak Bangsa.",
         },
         {
-          metric: "100% Valid",
-          label: "BCA Bank Formatting",
+          metric: "ID / EN",
+          label: "Bilingual Profile",
           context:
-            "Zero rejected bank transfers thanks to automated account and salary rule validation.",
+            "Accessible school information in both Indonesian and English for all parents and families.",
         },
         {
           metric: "Unified Hub",
           label: "citraanakbangsa.com",
           context:
-            "Connects public admissions with the school's live E-Raport and Online Bookstore systems.",
+            "Connects public school profile and admissions with CBT Online, SIAK, E-Raport, and CAB Store.",
+        },
+      ],
+      visualMode: "ux-flow",
+    },
+  },
+  {
+    number: "07",
+    slug: "cab-siak",
+    title: "SIAK CITRA ANAK BANGSA",
+    category: "School Information System · Academic & Finance",
+    role: "Lead Full-Stack Developer",
+    year: "2026",
+    projectStatus: "Live Production Portal",
+    audience: "Parents, School Finance & Academic Administration (PG-TK, SDK, SMPK)",
+    headline: "Academic records and school finance in one portal.",
+    description:
+      "Integrated Academic & Financial Information System (SIAK) for Sekolah Citra Anak Bangsa serving PG-TK, SDK, and SMPK families with Google Sign-In, first-time parent account activation, and strict CSP security.",
+    problemSolved:
+      "Unifies fragmented student academic data, tuition billing, and parent communication into a single authenticated portal across all three school levels.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "DOKU Payment Gateway",
+      "Google OAuth",
+      "Content Security Policy",
+    ],
+    coreFeatures: [
+      "Unified Academic & Financial Information Portal for PG-TK, SDK, and SMPK",
+      "Multi-student parent billing dashboard for Buku & SPP invoices with deposit balance support",
+      "DOKU Checkout integration supporting QRIS, Virtual Account (Mandiri, BSI, BRI, BNI, Permata, CIMB), and retail outlets",
+      "Flexible authentication via Email, Phone Number, or Google Sign-In with first-time parent activation",
+      "Strict Content Security Policy (CSP) and session protection for student and financial data",
+    ],
+    liveUrl: "https://siak.citraanakbangsa.com/",
+    clusterId: "cluster-cab-ops",
+    clusterCoordinates: [2.4, -1.8, 0.5],
+    accentColor: "#004AAD",
+    visuals: [
+      {
+        src: "/images/projects/cab/siak-hero.png",
+        title: "SIAK Citra Anak Bangsa · Portal Login & Aktivasi Akun",
+        caption:
+          "Antarmuka masuk resmi Sistem Informasi Akademik & Keuangan untuk jenjang PG-TK, SDK, dan SMPK dengan dukungan Email/Nomor HP, Google Sign-In, serta aktivasi akun orang tua baru.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-checkout-doku.png",
+        title: "Tagihan Siswa & Checkout DOKU (QRIS / Virtual Account)",
+        caption:
+          "Halaman pembayaran tagihan buku dan SPP multi-siswa yang terhubung langsung dengan DOKU Checkout (QRIS, Virtual Account bank nasional, dan gerai retail) beserta rincian biaya otomatis.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-tagihan-daftar.png",
+        title: "Daftar Tagihan Multi-Siswa & Saldo Deposit",
+        caption:
+          "Tampilan pemantauan tagihan lintas anak dalam satu akun orang tua lengkap dengan status jatuh tempo, pemilihan tagihan parsial atau penuh, serta opsi saldo deposit.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-riwayat.png",
+        title: "Riwayat Pembayaran & Ringkasan Sisa Tagihan",
+        caption:
+          "Halaman riwayat transaksi pembayaran sekolah yang transparan bagi orang tua untuk memantau status pelunasan dan total sisa tagihan per siswa.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-admin-dashboard.png",
+        title: "Admin Panel · Dashboard Keuangan Sekolah",
+        caption:
+          "Ringkasan posisi keuangan tahun ajaran aktif mencakup total penerimaan, tagihan belum lunas, dana belum dialokasikan, saldo deposit siswa, serta jadwal pengeluaran operasional.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-admin-tagihan.png",
+        title: "Admin Panel · Manajemen Tagihan & Pembayaran",
+        caption:
+          "Pusat pengelolaan transaksi DOKU Checkout, daftar penunggak dan jatuh tempo, penerbitan tagihan massal, serta pemetaan saldo deposit siswa.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-admin-siswa.png",
+        title: "Admin Panel · Data Siswa, Rombel & Akun Orang Tua",
+        caption:
+          "Direktori seluruh siswa lintas jenjang dan kelas dengan filter status, kelengkapan data, tautan akun wali, serta fitur impor data Excel.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-admin-pengeluaran.png",
+        title: "Admin Panel · Pengeluaran Operasional & Kas Kecil",
+        caption:
+          "Pencatatan realisasi kas keluar, kas kecil tunai, pengeluaran terjadwal, dan template pengeluaran berulang lengkap dengan filter kategori dan periode.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-admin-laporan.png",
+        title: "Admin Panel · Laporan & Rekap Pembayaran Kelas",
+        caption:
+          "Generator rekap status pembayaran dan rincian cicilan murid berdasarkan tahun ajaran, jenjang, kelas, bulan tagihan, dan jenis biaya.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/cab/siak-admin-pengaturan.png",
+        title: "Admin Panel · Konfigurasi Sekolah, Tarif & Log Audit",
+        caption:
+          "Pengaturan unit jenjang sekolah, kalender tahun ajaran, aturan jatuh tempo SPP, jenis biaya dan tarif, integrasi bank/gateway, hak akses, serta log audit.",
+        type: "authentic-capture",
+      },
+    ],
+    caseStudy: {
+      introduction:
+        "SIAK Citra Anak Bangsa (siak.citraanakbangsa.com) is the official Academic and Financial Information System built for Sekolah Citra Anak Bangsa to connect parents, teachers, and school administration across PG-TK, SDK, and SMPK.",
+      problemOrOpportunity:
+        "Managing academic tracking alongside tuition and school finance records across multiple grade levels creates administrative overhead when parents must rely on manual follow-ups or separate spreadsheets.",
+      engineeringApproach:
+        "Built a clean, security-hardened web portal featuring strict Content Security Policy headers, multi-method sign-in (Email, Phone Number, and Google OAuth), and a guided first-time activation flow tailored for parents.",
+      architectureLayers: [
+        {
+          layer: "01 / PARENT & STAFF AUTHENTICATION",
+          component: "Email / Phone + Google OAuth & First-Time Activation",
+          specification:
+            "Simplifies onboarding for new parents while protecting family accounts with strict session management and CSP headers.",
+        },
+        {
+          layer: "02 / MULTI-LEVEL SCHOOL PORTAL",
+          component: "PG-TK, SDK, & SMPK Unified Directory",
+          specification:
+            "Organizes student academic and financial records cleanly across all three educational divisions in one system.",
+        },
+        {
+          layer: "03 / ACADEMIC & FINANCE CORE",
+          component: "Integrated Administration Workflow",
+          specification:
+            "Connects academic updates and school billing status directly with the broader Citra Anak Bangsa web ecosystem.",
+        },
+      ],
+      verifiedOutcomes: [
+        {
+          metric: "3 Jenjang",
+          label: "PG-TK, SDK & SMPK",
+          context:
+            "One unified academic and financial portal serving every division of Sekolah Citra Anak Bangsa.",
+        },
+        {
+          metric: "SSO & Aktivasi",
+          label: "Parent-Friendly Access",
+          context:
+            "Supports Email/Phone login, Google Sign-In, and guided first-time parent account activation.",
+        },
+        {
+          metric: "Strict CSP",
+          label: "Hardened Web Security",
+          context:
+            "Protected with strict Content Security Policy rules for sensitive student and financial workflows.",
         },
       ],
       visualMode: "ux-flow",

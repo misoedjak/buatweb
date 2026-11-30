@@ -4,7 +4,7 @@ import { PROJECTS } from "@/data/projects";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://misoedjak.vercel.app";
+  const baseUrl = "https://buatweb.com";
 
   const projectRoutes = PROJECTS.map((project) => ({
     url: `${baseUrl}/work/${project.slug}`,

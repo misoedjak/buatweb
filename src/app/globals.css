@@ -26,6 +26,7 @@
 }
 
 html {
+  font-size: 15px;
   background-color: #FFFFFF;
   color: #0D2448;
   font-family: var(--font-figtree), system-ui, -apple-system, sans-serif;
@@ -33,6 +34,18 @@ html {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 13.5px;
+  }
+}
+
+@media (min-width: 1536px) {
+  html {
+    font-size: 14.5px;
+  }
 }
 
 body {
@@ -83,16 +96,51 @@ body {
   background: #003580;
 }
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.2s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatSlow 4.8s ease-in-out 1.4s infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto !important;
   }
 
+  .animate-fade-in {
+    animation: none !important;
+  }
+
   *,
   ::before,
   ::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 120ms !important;
+    scroll-behavior: auto !important;
+    transition-duration: 140ms !important;
   }
 }

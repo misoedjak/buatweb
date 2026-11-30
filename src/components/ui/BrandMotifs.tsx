@@ -1,5 +1,36 @@
 import React from "react";
 
+export function BuatwebLogo({ className = "w-12 h-10 text-[#004AAD]" }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 56 48"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M7 12V36"
+        stroke="currentColor"
+        strokeWidth="4"
+        strokeLinecap="round"
+      />
+      <path
+        d="M7 24C7 19.2 10.6 16 15.2 16C19.8 16 23 19.2 23 24C23 28.8 19.8 32.5 15.2 32.5C10.6 32.5 7 28.8 7 24Z"
+        stroke="currentColor"
+        strokeWidth="3.8"
+      />
+      <path
+        d="M27 17L32 34L38 20L44 34L49 17"
+        stroke="currentColor"
+        strokeWidth="3.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 export function GlobeMark({ className = "w-14 h-9" }: { className?: string }) {
   return (
     <svg
@@ -22,9 +53,11 @@ export function GlobeMark({ className = "w-14 h-9" }: { className?: string }) {
 export function SparkleCluster({
   className = "w-14 h-14 text-[#004AAD]",
   variant = "trio",
+  style,
 }: {
   className?: string;
   variant?: "trio" | "row";
+  style?: React.CSSProperties;
 }) {
   if (variant === "row") {
     return (
@@ -33,6 +66,7 @@ export function SparkleCluster({
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         className={className}
+        style={style}
         aria-hidden="true"
       >
         {[22, 66, 110, 154].map((cx) => (
@@ -52,6 +86,7 @@ export function SparkleCluster({
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
+      style={style}
       aria-hidden="true"
     >
       {/* Main 4-point star */}
@@ -113,8 +148,10 @@ export function DotMatrix({
 
 export function TopographicWaves({
   className = "w-64 h-64 text-[#EFF1F4]",
+  style,
 }: {
   className?: string;
+  style?: React.CSSProperties;
 }) {
   return (
     <svg
@@ -122,6 +159,7 @@ export function TopographicWaves({
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
+      style={style}
       aria-hidden="true"
     >
       <path

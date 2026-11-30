@@ -11,10 +11,10 @@ export default function HomePage() {
   return (
     <main className="relative z-10 bg-white">
       <HeroSection />
-      <EducationSection />
       <AboutSection />
       <SkillsSection />
       <ExperienceSection />
+      <EducationSection />
       <SelectedWorkSection />
       <AchievementSection />
       <ContactSection />

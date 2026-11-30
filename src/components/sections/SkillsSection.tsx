@@ -1,133 +1,217 @@
 "use client";
 
 import React, { useState } from "react";
+import { Code2, Workflow, GraduationCap, CreditCard } from "lucide-react";
 import { TOOLKIT_GROUPS } from "@/data/experience";
-import {
-  DotMatrix,
-  SparkleCluster,
-  TopographicWaves,
-} from "@/components/ui/BrandMotifs";
+import { TopographicWaves } from "@/components/ui/BrandMotifs";
+import Reveal from "@/components/ui/Reveal";
+import { useLanguage } from "@/lib/i18n";
 
-const CORE_SKILL_BARS = [
-  { label: "FULL-STACK WEB", percent: 95 },
-  { label: "AI & AUTOMATION", percent: 90 },
-  { label: "EDTECH & CBT SYSTEMS", percent: 92 },
-  { label: "PAYMENTS & CLOUD APIS", percent: 88 },
+const CORE_CAPABILITIES = [
+  {
+    icon: Code2,
+    idTitle: "Web Full-Stack",
+    enTitle: "Full-Stack Web",
+    idScope: "Antarmuka responsif, API backend, dan aplikasi web custom sesuai request.",
+    enScope: "Responsive frontends, backend APIs, and custom web apps built to request.",
+    groupIdx: 0,
+  },
+  {
+    icon: Workflow,
+    idTitle: "Otomasi & Portal Internal",
+    enTitle: "Automation & Internal Portals",
+    idScope: "Pengolahan data batch, kontrol akses peran, dan sistem operasional tim.",
+    enScope: "Batch data pipelines, role-based access control, and team operations portals.",
+    groupIdx: 4,
+  },
+  {
+    icon: GraduationCap,
+    idTitle: "Sistem EdTech & CBT",
+    enTitle: "EdTech & CBT Systems",
+    idScope: "Platform belajar online, ujian berbasis komputer, dan portal rapor akademik.",
+    enScope: "Online learning platforms, computer-based testing, and academic grading portals.",
+    groupIdx: 1,
+  },
+  {
+    icon: CreditCard,
+    idTitle: "Pembayaran & Integrasi API",
+    enTitle: "Payments & API Integrations",
+    idScope: "Checkout QRIS/Virtual Account (Midtrans & DOKU), webhook, dan sinkronisasi data.",
+    enScope: "QRIS/Virtual Account checkouts (Midtrans & DOKU), webhooks, and real-time sync.",
+    groupIdx: 5,
+  },
 ] as const;
 
+const TOOLKIT_ID_META: Record<string, { category: string; description: string }> = {
+  "01": {
+    category: "Frontend & Web",
+    description: "Antarmuka web yang cepat, responsif, mudah diakses, dan nyaman dipakai di desktop maupun mobile.",
+  },
+  "02": {
+    category: "Backend & API",
+    description: "Logika server yang aman, integrasi webhook pembayaran otomatis, dan arsitektur API yang terukur.",
+  },
+  "03": {
+    category: "Mobile & PWA",
+    description: "Aplikasi mobile dan web terpadu dengan penyimpanan lokal cepat yang tetap siap pakai meski offline.",
+  },
+  "04": {
+    category: "Database & Data",
+    description: "Basis data relasional terstruktur, penyimpanan lokal, serta pembaruan skema tanpa henti.",
+  },
+  "05": {
+    category: "Otomasi & Portal",
+    description: "Otomasi pengolahan data, portal internal berbasis peran, dan proses batch terjadwal.",
+  },
+  "06": {
+    category: "Pembayaran & Cloud",
+    description: "Deployment produksi, gerbang pembayaran Indonesia (Midtrans/DOKU), dan integrasi API real-time.",
+  },
+};
+
 export default function SkillsSection() {
+  const { lang } = useLanguage();
   const [activeGroupIdx, setActiveGroupIdx] = useState(0);
   const activeGroup = TOOLKIT_GROUPS[activeGroupIdx] || TOOLKIT_GROUPS[0];
 
   return (
     <section
       id="skills"
-      className="relative bg-white py-20 md:py-28 overflow-hidden scroll-mt-20"
+      className="relative bg-gradient-to-b from-[#F4F8FF]/70 via-white to-white py-12 md:py-16 overflow-hidden scroll-mt-20"
     >
-      {/* Bottom-Left Subtle Wave Watermark (Slide 4) */}
-      <TopographicWaves className="pointer-events-none absolute -bottom-16 -left-16 w-64 h-64 text-[#EFF1F4] select-none" />
+      {/* Subtle Bottom-Left Wave Watermark */}
+      <TopographicWaves className="pointer-events-none absolute -bottom-16 -left-16 w-60 h-60 text-[#EFF1F4] select-none" />
 
-      <div className="relative z-10 max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
-          {/* Left Column: MY SKILLS + Narrative + Dot Matrix */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="relative inline-flex items-start gap-4">
-              <h2 className="font-display text-[clamp(3.2rem,7vw,5.8rem)] leading-[0.92] uppercase text-[#004AAD]">
-                MY SKILLS
+      <div className="relative z-10 max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10">
+        <Reveal>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            {/* Left Column: Clean Editorial Intro */}
+            <div className="lg:col-span-4 space-y-5">
+              <h2 className="font-display text-[clamp(2.4rem,4.8vw,4.2rem)] leading-[0.92] uppercase text-[#004AAD]">
+                {lang === "id" ? "KEAHLIAN" : "MY SKILLS"}
               </h2>
-              <SparkleCluster className="w-12 h-12 text-[#004AAD] -mt-3 shrink-0" />
+
+              <p className="text-base text-[#0D2448] leading-relaxed">
+                {lang === "id" ? (
+                  <>
+                    Melalui{" "}
+                    <strong className="font-bold text-[#004AAD]">
+                      BUATWEB (Buatweb.com)
+                    </strong>
+                    , saya merancang produk web secara menyeluruh, mulai dari
+                    antarmuka Next.js yang responsif dan backend Python/PHP yang
+                    andal hingga gerbang pembayaran otomatis dan sistem
+                    operasional internal.
+                  </>
+                ) : (
+                  <>
+                    Through{" "}
+                    <strong className="font-bold text-[#004AAD]">
+                      BUATWEB (Buatweb.com)
+                    </strong>
+                    , I engineer complete end-to-end web products, from
+                    responsive Next.js frontends and dependable Python/PHP
+                    backends to automated payment gateways and internal
+                    operations systems.
+                  </>
+                )}
+              </p>
+
+              <p className="text-sm sm:text-base text-[#3A5683] leading-relaxed">
+                {lang === "id"
+                  ? "Klik bidang keahlian di samping untuk melihat daftar teknologi dan perangkat yang saya gunakan di proyek nyata."
+                  : "Select any capability area to inspect the exact technologies and tools used across shipped projects."}
+              </p>
             </div>
 
-            <p className="text-base md:text-lg text-[#0D2448] leading-relaxed max-w-[48ch]">
-              Through <strong className="text-[#004AAD]">BUATWEB (Buatweb.com)</strong>,
-              I engineer complete end-to-end web products — from responsive
-              Next.js frontends and high-speed Python/PHP backends to automated
-              payment gateways and guarded AI assistants.
-            </p>
-
-            <p className="text-base text-[#3A5683] leading-relaxed max-w-[48ch]">
-              Every stack choice prioritizes real-world speed, zero-downtime
-              data integrity, and effortless usability for non-technical clients
-              and end users.
-            </p>
-
-            <div className="pt-4">
-              <DotMatrix rows={4} cols={3} className="text-[#004AAD]" />
-            </div>
-          </div>
-
-          {/* Right Column: Slide 4 Pill Progress Bars + Interactive Tech Stack Filter */}
-          <div className="lg:col-span-7 space-y-10">
-            {/* Exact Slide 4 Style Pill Bars (#004AAD Fill on #97C3FF Track) */}
-            <div className="space-y-6">
-              {CORE_SKILL_BARS.map((skill) => (
-                <div key={skill.label} className="space-y-2">
-                  <div className="flex items-baseline justify-between gap-4">
-                    <h3 className="font-display text-2xl sm:text-3xl uppercase text-[#004AAD]">
-                      {skill.label}
-                    </h3>
-                    <span className="font-display text-2xl sm:text-3xl text-[#004AAD] tabular-nums">
-                      {skill.percent}%
-                    </span>
-                  </div>
-                  <div
-                    role="progressbar"
-                    aria-valuenow={skill.percent}
-                    aria-valuemin={0}
-                    aria-valuemax={100}
-                    aria-label={`${skill.label} proficiency ${skill.percent}%`}
-                    className="w-full h-5 sm:h-6 rounded-full bg-[#97C3FF] overflow-hidden"
-                  >
-                    <div
-                      className="h-full rounded-full bg-[#004AAD] transition-all duration-700"
-                      style={{ width: `${skill.percent}%` }}
-                    />
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            {/* Interactive Technical Toolkit Matrix */}
-            <div className="rounded-[28px] border-2 border-[#004AAD]/15 bg-[#F7FAFF] p-6 sm:p-7 space-y-5">
-              <div className="flex flex-wrap gap-2">
-                {TOOLKIT_GROUPS.map((group, idx) => {
-                  const active = idx === activeGroupIdx;
+            {/* Right Column: Clean 2x2 Capability Matrix (No Arbitrary Percentages) + Tech Stack Explorer */}
+            <div className="lg:col-span-8 space-y-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {CORE_CAPABILITIES.map((cap) => {
+                  const Icon = cap.icon;
+                  const isLinkedActive = activeGroupIdx === cap.groupIdx;
                   return (
                     <button
-                      key={group.category}
+                      key={cap.enTitle}
                       type="button"
-                      onClick={() => setActiveGroupIdx(idx)}
-                      aria-pressed={active}
-                      className={`min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
-                        active
-                          ? "bg-[#004AAD] text-white"
-                          : "bg-white text-[#004AAD] border border-[#004AAD]/20 hover:border-[#004AAD]"
+                      onClick={() => setActiveGroupIdx(cap.groupIdx)}
+                      aria-pressed={isLinkedActive}
+                      className={`group text-left rounded-2xl p-5 border transition-all duration-200 cursor-pointer flex items-start gap-4 ${
+                        isLinkedActive
+                          ? "bg-[#F4F8FF] border-[#004AAD]/45 shadow-[0_10px_24px_rgba(0,74,173,0.09)]"
+                          : "bg-white border-[#004AAD]/12 hover:border-[#004AAD]/35 hover:bg-[#FAFBFD]"
                       }`}
                     >
-                      {group.category}
+                      <div
+                        className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 mt-0.5 transition-colors ${
+                          isLinkedActive
+                            ? "bg-[#004AAD] text-white"
+                            : "bg-[#EFF5FF] text-[#004AAD] group-hover:bg-[#004AAD] group-hover:text-white"
+                        }`}
+                      >
+                        <Icon className="w-5 h-5" />
+                      </div>
+
+                      <div className="space-y-1.5">
+                        <h3 className="font-sans text-sm sm:text-[15px] font-extrabold tracking-tight text-[#0D2448]">
+                          {lang === "id" ? cap.idTitle : cap.enTitle}
+                        </h3>
+                        <p className="text-xs sm:text-[13px] text-[#3A5683] leading-relaxed">
+                          {lang === "id" ? cap.idScope : cap.enScope}
+                        </p>
+                      </div>
                     </button>
                   );
                 })}
               </div>
 
-              <div className="space-y-3 pt-1">
-                <p className="text-sm text-[#3A5683] leading-relaxed">
-                  {activeGroup.description}
-                </p>
+              {/* Interactive Tech Stack Explorer */}
+              <div className="rounded-[24px] border border-[#004AAD]/15 bg-[#F7FAFF] p-5 sm:p-6 space-y-5">
                 <div className="flex flex-wrap gap-2">
-                  {activeGroup.items.map((tool) => (
-                    <span
-                      key={tool}
-                      className="px-3.5 py-1.5 rounded-full bg-white border border-[#004AAD]/20 text-sm font-semibold text-[#0D2448]"
-                    >
-                      {tool}
-                    </span>
-                  ))}
+                  {TOOLKIT_GROUPS.map((group, idx) => {
+                    const active = idx === activeGroupIdx;
+                    const idMeta = TOOLKIT_ID_META[group.index];
+                    return (
+                      <button
+                        key={group.category}
+                        type="button"
+                        onClick={() => setActiveGroupIdx(idx)}
+                        aria-pressed={active}
+                        className={`min-h-[36px] px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer active:scale-95 ${
+                          active
+                            ? "bg-[#004AAD] text-white shadow-[0_6px_14px_rgba(0,74,173,0.2)]"
+                            : "bg-white text-[#3A5683] border border-[#004AAD]/15 hover:border-[#004AAD] hover:text-[#004AAD]"
+                        }`}
+                      >
+                        {lang === "id" && idMeta
+                          ? idMeta.category
+                          : group.category}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <div className="space-y-3.5 pt-2 border-t border-[#004AAD]/10">
+                  <p className="text-sm text-[#3A5683] leading-relaxed">
+                    {lang === "id" && TOOLKIT_ID_META[activeGroup.index]
+                      ? TOOLKIT_ID_META[activeGroup.index].description
+                      : activeGroup.description}
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {activeGroup.items.map((tool) => (
+                      <span
+                        key={tool}
+                        className="px-3 py-1.5 rounded-xl bg-white border border-[#004AAD]/12 text-xs font-semibold text-[#0D2448] shadow-[0_2px_6px_rgba(0,45,110,0.04)]"
+                      >
+                        {tool}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

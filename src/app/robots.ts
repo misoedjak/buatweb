@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://misoedjak.vercel.app/sitemap.xml",
+    sitemap: "https://buatweb.com/sitemap.xml",
   };
 }
