@@ -5,16 +5,16 @@ export const PROJECTS: ProjectItem[] = [
     number: "01",
     slug: "lighthouse-suite",
     title: "LIGHTHOUSE SUITE",
-    category: "Team Workspace · Mobile & Web App",
+    category: "Church & Bible App · Mobile & Web",
     role: "Lead Systems Architect",
     year: "2026",
-    projectStatus: "Multi-Platform Product Suite",
-    audience: "Organizations, Teams & Operations Leaders",
-    headline: "Operations, connected.",
+    projectStatus: "Multi-Platform Church & Bible App",
+    audience: "Churches, Congregations, Pastors & Ministry Teams",
+    headline: "Scripture, fellowship, and church life in one app.",
     description:
-      "An all-in-one workspace app for mobile and web that unites team scheduling, presentation planning, and fast role-based search across verified internal documents.",
+      "A mobile and web church companion app centered on an integrated Bible reader and Scripture search, paired with guided faith journeys, church announcements, community social feeds, and ministry coordination.",
     problemSolved:
-      "Replaces scattered calendars, slide decks, and disconnected folders with one fast, offline-capable workspace where every team member only sees what their role permits.",
+      "Brings daily Bible reading, guided devotionals, church news, and ministry serving schedules into one calm, dark-mode app tailored for both congregation members and church leaders.",
     technologies: [
       "Flutter",
       "Dart",
@@ -26,12 +26,12 @@ export const PROJECTS: ProjectItem[] = [
       "SQLite",
     ],
     coreFeatures: [
-      "Unified Mobile & Web App (Flutter) with instant offline-ready speed",
-      "Indexed Internal Knowledge Search grounded in verified organizational documents",
-      "Role-Based Access Control so team members only access authorized data",
-      "Interactive Schedule Planner & Presentation Deck Builder",
-      "Dedicated Web Admin Dashboard for managing users, roles, and content",
-      "Local browser database engine (WebAssembly SQLite) for zero-lag search",
+      "Integrated Bible Reader with chapter navigation and fast Scripture search",
+      "Guided Faith Journeys, devotional study plans, and sermon preparation tools",
+      "Personalized role-based onboarding for pastors, ministry leaders, volunteers, and members",
+      "Church News, event announcements, and congregation community social feed",
+      "Ministry serving schedules and team coordination across mobile and web",
+      "Spaces-Admin web portal for church administrators to manage spaces, roles, and content",
     ],
     clusterId: "cluster-lighthouse",
     clusterCoordinates: [-2.8, 1.4, 0.8],
@@ -39,78 +39,78 @@ export const PROJECTS: ProjectItem[] = [
     visuals: [
       {
         src: "/images/projects/lighthouse/onboarding-step1.png",
-        title: "Onboarding Step 1 · Pemilihan Peran Tim",
+        title: "Onboarding Step 1 · Pemilihan Peran di Gereja",
         caption:
-          "Alur onboarding personalisasi peran (Pastor, Administrator, Board Member, Ministry Leader, Volunteer, Member) dengan antarmuka gelap khas Lighthouse.",
+          "Alur onboarding personalisasi peran gereja (Pastor, Administrator, Board Member, Ministry Leader, Volunteer, Member) dengan antarmuka gelap khas Lighthouse.",
         type: "authentic-capture",
       },
       {
         src: "/images/projects/lighthouse/onboarding-step2.png",
-        title: "Onboarding Step 2 · Profil Komunitas",
+        title: "Onboarding Step 2 · Profil & Denominasi Gereja",
         caption:
-          "Langkah penyesuaian profil komunitas dan preferensi workspace saat pengguna baru bergabung.",
+          "Langkah penyesuaian profil gereja dan preferensi komunitas saat jemaat atau pelayan baru bergabung.",
         type: "authentic-capture",
       },
       {
         src: "/images/projects/lighthouse/onboarding-step3.jpg",
-        title: "Onboarding Step 3 · Personalisasi Tujuan Workspace",
+        title: "Onboarding Step 3 · Personalisasi Tujuan Pelayanan & Studi Alkitab",
         caption:
-          "Pilihan kebutuhan utama pengguna untuk menyesuaikan dashboard, jadwal pelayanan, materi, dan komunikasi tim.",
+          "Pilihan kebutuhan utama pengguna mulai dari studi Alkitab, jadwal pelayanan, pengumuman gereja, hingga persiapan materi khotbah.",
         type: "authentic-capture",
       },
       {
         src: "/images/projects/lighthouse/bible-reader.png",
         title: "Integrated Bible Reader & Scripture Search",
         caption:
-          "Antarmuka pembaca Alkitab bawaan dengan pencarian ayat cepat, navigasi bab, dan tampilan gelap yang nyaman dibaca.",
+          "Antarmuka pembaca Alkitab bawaan dengan pencarian ayat cepat, navigasi pasal, dan tampilan gelap yang nyaman dibaca.",
         type: "authentic-capture",
       },
     ],
     caseStudy: {
       introduction:
-        "Lighthouse Suite was built for organizations that need a single, reliable place to plan events, coordinate team schedules, prepare presentation decks, and search internal knowledge across both mobile phones and desktop browsers.",
+        "Lighthouse Suite is a cross-platform church and Bible companion application built for congregations, pastors, and ministry teams. It unites daily Scripture reading, guided faith journeys, church announcements, and serving coordination across mobile and desktop browsers.",
       problemOrOpportunity:
-        "Teams coordinating complex weekly operations often juggle four or five disconnected apps: one for schedules, another for slides, another for chat, and scattered document folders where sensitive leadership files are hard to manage safely.",
+        "Congregation members and ministry teams often switch between a separate Bible app, chat groups for church announcements, and scattered calendars for serving schedules and sermon notes.",
       engineeringApproach:
-        "We designed a three-part ecosystem: (1) A cross-platform Flutter app for iOS, Android, and Web powered by a local WebAssembly SQLite database so screens load instantaneously; (2) A permission-aware internal search engine that checks a user's role before retrieving internal documents; and (3) Spaces-Admin, a dedicated web control center for administrators.",
+        "Built a unified Flutter mobile and web application backed by a local WebAssembly SQLite database for smooth offline-ready Scripture reading, paired with a role-personalized onboarding flow and the Spaces-Admin web portal for church administrators.",
       architectureLayers: [
         {
-          layer: "01 / USER EXPERIENCE (MOBILE & WEB)",
-          component: "Flutter App + Instant Local Database",
+          layer: "01 / BIBLE & FAITH JOURNEY APP (MOBILE & WEB)",
+          component: "Flutter App + Local SQLite Engine",
           specification:
-            "Single codebase running natively on mobile and web with an embedded WebAssembly SQLite worker so schedules and slides open with zero loading spinners.",
+            "Single codebase for iOS, Android, and Web featuring an integrated Bible reader, Scripture search, guided journeys, and church news with offline-ready local storage.",
         },
         {
-          layer: "02 / INTERNAL KNOWLEDGE SEARCH",
-          component: "Permission-Aware Document Engine",
+          layer: "02 / ROLE-PERSONALIZED CHURCH EXPERIENCE",
+          component: "Congregation & Ministry Onboarding",
           specification:
-            "Routes user queries through a strict role-based access filter so team members only retrieve approved, accurate organizational documents.",
+            "Adapts the app experience based on each user's church role (pastor, administrator, ministry leader, volunteer, or congregation member) and goals.",
         },
         {
-          layer: "03 / ADMIN CONTROL CENTER",
+          layer: "03 / CHURCH ADMIN CONTROL CENTER",
           component: "Spaces-Admin Web Portal",
           specification:
-            "Vite + TypeScript management dashboard enabling leaders to oversee workspaces, permissions, and content updates.",
+            "Vite + TypeScript administration dashboard for church leaders to manage congregation spaces, roles, announcements, and ministry content.",
         },
       ],
       verifiedOutcomes: [
         {
-          metric: "3 Apps in 1",
-          label: "Complete Ecosystem",
+          metric: "All-in-One",
+          label: "Bible & Church Hub",
           context:
-            "Mobile/Web Workspace App, Role-Safe Document Engine, and Admin Control Portal working seamlessly together.",
+            "Unites Bible reading, Scripture search, guided journeys, church news, and ministry coordination in one app.",
         },
         {
-          metric: "Instant Load",
-          label: "Offline-Ready Speed",
+          metric: "Offline-Ready",
+          label: "Local SQLite Speed",
           context:
-            "Powered by an in-browser WebAssembly SQLite engine for lag-free planning and search.",
+            "Powered by an embedded WebAssembly SQLite engine so Scripture chapters and church content load smoothly.",
         },
         {
-          metric: "100% Role-Safe",
-          label: "Guarded Access Control",
+          metric: "Role-Aware",
+          label: "Tailored for Every Member",
           context:
-            "Every document lookup is filtered by the user's role permissions before displaying internal records.",
+            "Personalized onboarding and access controls for pastors, ministry coordinators, volunteers, and congregation members.",
         },
       ],
       visualMode: "knowledge-graph",

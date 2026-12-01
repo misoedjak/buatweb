@@ -98,7 +98,7 @@ function ProjectCardPreview({
 
 const PROJECT_FILTERS = [
   { id: "all", idLabel: "Semua Proyek", enLabel: "All Projects" },
-  { id: "workspace", idLabel: "Aplikasi Workspace", enLabel: "Workspace Apps", slugs: ["lighthouse-suite"] },
+  { id: "workspace", idLabel: "Aplikasi Gereja & Alkitab", enLabel: "Church & Bible App", slugs: ["lighthouse-suite"] },
   { id: "edtech", idLabel: "EdTech & Sekolah", enLabel: "EdTech & School", slugs: ["nova-academy", "cab-eraport", "cab-payroll-portal", "cab-siak"] },
   { id: "commerce", idLabel: "E-Commerce", enLabel: "E-Commerce", slugs: ["cab-bookstore"] },
   { id: "brand", idLabel: "Brand & Event", enLabel: "Brand & Event", slugs: ["maganta-creo"] },
@@ -109,10 +109,10 @@ const PROJECT_ID_COPY: Record<
   { category: string; description: string; metricBadge: string }
 > = {
   "lighthouse-suite": {
-    category: "Aplikasi Workspace",
+    category: "Aplikasi Gereja & Alkitab",
     description:
-      "Aplikasi workspace terpadu untuk mobile dan web yang menyatukan penjadwalan tim, penyusunan presentasi, dan pencarian dokumen internal berbasis peran.",
-    metricBadge: "3 Aplikasi Terpadu",
+      "Aplikasi pendamping gereja dan pembaca Alkitab untuk mobile dan web yang menyatukan pencarian ayat, perjalanan iman, pengumuman jemaat, serta jadwal pelayanan.",
+    metricBadge: "Alkitab & Gereja",
   },
   "nova-academy": {
     category: "Platform EdTech",
