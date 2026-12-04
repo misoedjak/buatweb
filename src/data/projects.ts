@@ -924,6 +924,133 @@ export const PROJECTS: ProjectItem[] = [
       visualMode: "ux-flow",
     },
   },
+  {
+    number: "08",
+    slug: "dcika-bakery",
+    title: "D'CIKA CAKES & BAKERY",
+    category: "F&B E-Commerce & Interactive Store Locator · Web",
+    role: "UI/UX Designer & Web Developer",
+    year: "2026",
+    projectStatus: "Live Interactive Brand Redesign & Admin Portal",
+    audience: "Indonesian Bakery Customers, Event Planners & Multi-Branch Retail Teams",
+    headline: "A modern digital flagship for 34 bakery branches across Indonesia.",
+    description:
+      "A complete contemporary web redesign for D'Cika Cakes & Bakery (34+ outlets across Greater Jakarta, Makassar, and Kendari), featuring a full-bleed official video hero, bilingual ID/EN support, regional Jabodetabek & Sulawesi pricing, an interactive 34-branch Leaflet map, a custom cake estimator, WhatsApp order bag, and an Admin CMS portal.",
+    problemSolved:
+      "Replaces an outdated, broken WordPress storefront with missing product photos, dead checkout flows, and a hijacked store locator—transforming it into a fast, mobile-first ordering hub with live WhatsApp checkout and interactive branch discovery.",
+    technologies: [
+      "HTML5",
+      "Modern CSS3",
+      "Vanilla JavaScript",
+      "Leaflet.js",
+      "OpenStreetMap",
+      "Bilingual i18n (ID/EN)",
+      "LocalStorage CMS",
+      "GitHub Pages",
+    ],
+    coreFeatures: [
+      "Full-bleed official video hero with custom playback, mute, and live progress controls",
+      "Bilingual ID | EN instant switcher (Indonesian default) across storefront, catalog, map, and cart",
+      "Interactive 2026 product catalog with live size selector & Jabodetabek vs. Makassar–Kendari regional price switcher",
+      "Interactive 34-outlet animated OpenStreetMap locator with pulsing orange brand pins and smooth flyTo transitions",
+      "Quick Custom Cake estimator (Photo Cake, 2-Tier, 3D Fondant, Party Size) + automatic WhatsApp order bag",
+      "Dedicated Admin Portal (admin.html) for live product CRUD, size/price editing, and local photo uploads",
+    ],
+    liveUrl: "https://misoedjak.github.io/dcika-bakery/",
+    clusterId: "cluster-dcika",
+    clusterCoordinates: [0.1, 0.25, 2.35],
+    accentColor: "#E8551A",
+    subsystems: [
+      {
+        name: "D'Cika Public Storefront (ID / EN)",
+        url: "https://misoedjak.github.io/dcika-bakery/",
+        description:
+          "Responsive bilingual storefront with video hero, interactive catalog, regional pricing, 34-outlet animated map, and WhatsApp checkout.",
+        achievement: "100% official brand assets & zero-overflow mobile UX",
+        stack: ["HTML5", "CSS3", "Vanilla JS", "Leaflet.js", "i18n"],
+      },
+      {
+        name: "D'Cika Admin Portal (Catalog & Price CMS)",
+        url: "https://misoedjak.github.io/dcika-bakery/admin.html",
+        description:
+          "Authenticated admin dashboard allowing staff to add, edit, or delete cakes, update multi-size IDR pricing, upload photos, and sync changes live.",
+        achievement: "Instant storefront sync with zero page-builder bloat",
+        stack: ["Vanilla JS", "Session Auth", "LocalStorage Sync"],
+      },
+    ],
+    visuals: [
+      {
+        src: "/images/projects/dcika/live-hero.png",
+        title: "Full-Bleed Official Video Hero & Brand Navbar",
+        caption:
+          "Tampilan utama dengan navbar oranye khas D'Cika, switcher bahasa ID/EN, tombol keranjang smoked-glass, dan video resmi layar penuh.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dcika/live-map.png",
+        title: "Interactive 34-Outlet Animated Map (Jabodetabek & Sulawesi)",
+        caption:
+          "Peta interaktif OpenStreetMap dengan 34 titik lokasi oranye berdenyut, animasi flyTo halus antar wilayah, dan popup langsung ke Google Maps.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dcika/live-catalog.jpg",
+        title: "2026 Signature Catalog — London Cake & Regional Pricing",
+        caption:
+          "Katalog resmi 2026 dengan pemilih ukuran real-time, switcher harga Jabodetabek vs Makassar–Kendari, dan keranjang otomatis ke WhatsApp.",
+        type: "authentic-capture",
+      },
+    ],
+    caseStudy: {
+      introduction:
+        "D'Cika Cakes & Bakery is a beloved Indonesian bakery chain founded in 2011 with 34+ branches across Greater Jakarta, Makassar, and Kendari and 176K+ Instagram followers. This project reimagines their web presence into a contemporary, conversion-focused digital flagship.",
+      problemOrOpportunity:
+        "Their legacy 2018 WordPress site suffered from dozens of broken 404 product images, non-functional WooCommerce checkout, outdated contact info, and a compromised store locator page—creating friction for birthday cake buyers.",
+      engineeringApproach:
+        "Engineered a lightweight, zero-framework web experience using semantic HTML5, custom CSS tokens harmonized to D'Cika's official Tangerine Orange and crisp white aesthetic, Leaflet.js with OpenStreetMap for smooth 34-branch mapping, an instant ID/EN i18n layer, and a synced Admin Portal.",
+      architectureLayers: [
+        {
+          layer: "01 / BILINGUAL STOREFRONT & VIDEO HERO",
+          component: "Full-Bleed Official Video + ID/EN i18n Engine",
+          specification:
+            "Loads official brand media with responsive mobile-first grids (2-column compact catalog, auto-gliding trust strip, and collapsible custom cake guide).",
+        },
+        {
+          layer: "02 / REGIONAL CATALOG & WHATSAPP COMMERCE",
+          component: "Live Size/Price Selector + Slide-Out Order Bag",
+          specification:
+            "Switches dynamically between Greater Jakarta and Makassar–Kendari 2026 price tiers and compiles formatted WhatsApp order messages automatically.",
+        },
+        {
+          layer: "03 / INTERACTIVE 34-OUTLET MAP & ADMIN CMS",
+          component: "Leaflet.js Pulsing Pin Map + Admin Portal",
+          specification:
+            "Smooth flyTo transitions across 34 Indonesian branches paired with an authenticated admin dashboard for live menu and price management.",
+        },
+      ],
+      verifiedOutcomes: [
+        {
+          metric: "34 Branches",
+          label: "Interactive Animated Map",
+          context:
+            "Maps all Greater Jakarta, Makassar, and Kendari branches with pulsing pins, region filters, and 1-click Google Maps links.",
+        },
+        {
+          metric: "ID & EN",
+          label: "Instant Bilingual Switch",
+          context:
+            "Indonesian-first storefront with one-click English translation across navigation, catalog, map, FAQ, and checkout.",
+        },
+        {
+          metric: "0 Errors",
+          label: "Desktop & Mobile Verified",
+          context:
+            "Audited across 1440×900 desktop and 390×844 mobile viewports with zero horizontal overflow and zero console errors.",
+        },
+      ],
+      visualMode: "ux-flow",
+    },
+  },
 ];
 
 export function getProjectBySlug(slug: string): ProjectItem | undefined {

@@ -50,6 +50,92 @@ export default function ProjectVisualArt({
   const [payrollMode, setPayrollMode] = useState<"PAYROLL" | "PORTAL">("PAYROLL");
 
   // ============================================================================
+  // 07: D'CIKA CAKES & BAKERY — Live Flagship & 34-Outlet Map Gallery
+  // ============================================================================
+  if (project.slug === "dcika-bakery") {
+    const visuals = project.visuals.filter((v) => v.src);
+    const current = visuals[activeSlide] || visuals[0];
+    const tabNames = ["01 Video Hero", "02 34-Outlet Map", "03 2026 Catalog"];
+
+    return (
+      <div className="relative bg-[#15181B] border border-[#34383D] overflow-hidden group">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 border-b border-[#34383D] bg-[#0B0D10]/95 font-mono text-[11px] tracking-[0.14em] uppercase text-[#969B9F]">
+          <div className="flex items-center gap-2">
+            <span className="w-2 h-2 rounded-full bg-[#E8551A]" />
+            <span className="text-[#F2F0EA]">LIVE F&amp;B FLAGSHIP &amp; ADMIN CMS</span>
+          </div>
+          <div className="flex flex-wrap items-center gap-1.5">
+            {visuals.map((v, idx) => (
+              <button
+                key={v.title}
+                type="button"
+                aria-pressed={activeSlide === idx}
+                onClick={(e) => {
+                  e.preventDefault();
+                  e.stopPropagation();
+                  setActiveSlide(idx);
+                }}
+                className={`min-h-[44px] px-3 py-2 border transition-colors cursor-pointer ${
+                  activeSlide === idx
+                    ? "border-[#E8551A] text-[#F2F0EA] bg-[#E8551A]/15 font-medium"
+                    : "border-[#34383D] text-[#969B9F] hover:text-[#F2F0EA]"
+                }`}
+              >
+                {tabNames[idx] || `0${idx + 1}`}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div
+          className={`relative ${
+            compact ? "aspect-[16/10]" : "aspect-[16/9]"
+          } w-full bg-[#0B0D10] overflow-hidden`}
+        >
+          {current?.src && (
+            <img
+              src={`${bp}${current.src}`}
+              alt={current.title}
+              loading="lazy"
+              decoding="async"
+              width={1280}
+              height={720}
+              className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
+            />
+          )}
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10] via-[#0B0D10]/20 to-transparent opacity-90" />
+
+          <div className="absolute bottom-0 left-0 right-0 p-5 md:p-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <p className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#E8551A] mb-1">
+                CAPTURE 0{activeSlide + 1} OF 0{visuals.length} // LIVE DEPLOYMENT
+              </p>
+              <p className="font-display text-base md:text-xl font-bold text-[#F2F0EA]">
+                {current?.title}
+              </p>
+              <p className="text-xs md:text-sm text-[#F2F0EA]/80 max-w-xl mt-1">
+                {current?.caption}
+              </p>
+            </div>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={(e) => e.stopPropagation()}
+                className="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 border border-[#E8551A] bg-[#E8551A]/15 text-[#F2F0EA] font-mono text-xs uppercase tracking-[0.12em] hover:bg-[#E8551A] transition-colors shrink-0"
+              >
+                <span>Open Live Site</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            )}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // ============================================================================
   // 01: LIGHTHOUSE SUITE — Authentic Multi-Screen Workspace Gallery
   // ============================================================================
   if (project.slug === "lighthouse-suite") {

@@ -62,6 +62,13 @@ export const CLUSTER_ANCHORS: ClusterAnchor[] = [
     center: new THREE.Vector3(0.4, -2.55, -0.7),
     color: new THREE.Color("#AEB8C1"),
   },
+  {
+    id: "cluster-dcika",
+    label: "D'CIKA // PATISSERIE",
+    code: "08",
+    center: new THREE.Vector3(0.1, 0.25, 2.35),
+    color: new THREE.Color("#E8551A"),
+  },
 ];
 
 // Deterministic PRNG (Mulberry32) so the architectural network is 100% consistent across renders
@@ -162,6 +169,7 @@ export function buildArchitecturalNetwork(isMobile = false): NetworkData {
     "cluster-cab-store": [],
     "cluster-cab-eraport": [],
     "cluster-cab-ops": [],
+    "cluster-dcika": [],
   };
   const pulseSegments: { start: THREE.Vector3; end: THREE.Vector3; speed: number; offset: number }[] = [];
 
