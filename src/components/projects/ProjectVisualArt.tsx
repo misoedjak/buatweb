@@ -61,6 +61,8 @@ export default function ProjectVisualArt({
       "03 Video Reels",
       "04 Gallery",
       "05 Calculator",
+      "06 Expo",
+      "07 Maps & WA",
     ];
 
     return (

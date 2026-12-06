@@ -1132,6 +1132,20 @@ export const PROJECTS: ProjectItem[] = [
           "Kalkulator estimasi porsi prasmanan real-time untuk New Vanda A, B, dan C lengkap dengan indikator otomatis Gratis 1 Set VIP Table Setup.",
         type: "authentic-capture",
       },
+      {
+        src: "/images/projects/dm-catering/capture-06-expo.png",
+        title: "19th Bekasi Wedding Exhibition & Festival Rasa Testfood",
+        caption:
+          "Bagian agenda pameran pernikahan dan testfood berkala lengkap dengan poster resmi, status acara terkini, dan tautan formulir reservasi.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dm-catering/capture-07-maps.png",
+        title: "Interactive Google Maps & Direct WhatsApp Inquiry Form",
+        caption:
+          "Peta lokasi interaktif kantor pemasaran Jatibening Pondok Gede berdampingan dengan formulir permintaan penawaran yang langsung tersambung ke WhatsApp admin.",
+        type: "authentic-capture",
+      },
     ],
     caseStudy: {
       introduction:
