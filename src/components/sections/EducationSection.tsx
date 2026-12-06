@@ -40,14 +40,14 @@ export default function EducationSection() {
   return (
     <section
       id="education"
-      className="relative bg-white overflow-hidden pt-12 md:pt-16 pb-8 scroll-mt-20"
+      className="relative bg-white overflow-hidden pt-10 md:pt-16 pb-6 md:pb-8 scroll-mt-20"
     >
       {/* Top-Left Subtle Wave Motif (Slide 2) */}
       <TopographicWaves className="pointer-events-none absolute -top-10 -left-16 w-60 h-60 text-[#EFF1F4] select-none" />
 
       {/* Upper White Split Header */}
-      <div className="relative z-10 max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10 pb-12 md:pb-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div className="relative z-10 max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10 pb-7 md:pb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-center">
           <div className="lg:col-span-5">
             <h2 className="font-display text-[clamp(2.4rem,4.8vw,4.2rem)] leading-[0.92] uppercase text-[#004AAD]">
               {lang === "id" ? "PENDIDIKAN" : "EDUCATION"}
@@ -56,14 +56,14 @@ export default function EducationSection() {
 
           {/* Right Rounded Architectural Academic Highlight Card */}
           <div className="lg:col-span-7">
-            <div className="rounded-[28px] bg-[#004AAD] text-white p-7 sm:p-9 relative overflow-hidden shadow-[0_16px_40px_rgba(0,74,173,0.16)]">
+            <div className="rounded-[24px] sm:rounded-[28px] bg-[#004AAD] text-white p-5 sm:p-9 relative overflow-hidden shadow-[0_16px_40px_rgba(0,74,173,0.16)]">
               <div
                 aria-hidden="true"
                 className="absolute -right-8 -bottom-8 w-44 h-44 rounded-full bg-[#97C3FF]/15"
               />
-              <div className="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-                <div className="space-y-2.5 max-w-lg">
-                  <div className="inline-flex items-center gap-2 text-xs font-bold tracking-wider uppercase text-[#97C3FF]">
+              <div className="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 sm:gap-6">
+                <div className="space-y-2 sm:space-y-2.5 max-w-lg">
+                  <div className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold tracking-wider uppercase text-[#97C3FF]">
                     <GraduationCap className="w-4 h-4" />
                     <span>
                       {lang === "id"
@@ -71,22 +71,22 @@ export default function EducationSection() {
                         : "ACADEMIC · IT ENGINEERING · EDUCATION"}
                     </span>
                   </div>
-                  <p className="font-display text-2xl sm:text-3xl uppercase tracking-wide text-white leading-tight">
+                  <p className="font-display text-xl sm:text-3xl uppercase tracking-wide text-white leading-tight">
                     {lang === "id"
                       ? "WEB DEVELOPMENT, OPERASIONAL IT & EDUKASI INFORMATIKA"
                       : "WEB DEVELOPMENT, IT OPERATIONS & INFORMATICS EDUCATION"}
                   </p>
-                  <p className="text-sm sm:text-base text-[#DCEBFF] leading-relaxed">
+                  <p className="hidden sm:block text-sm sm:text-base text-[#DCEBFF] leading-relaxed">
                     {lang === "id"
                       ? "Memadukan pendidikan Ilmu Komputer di BINUS dengan peran profesional sebagai IT Web Developer, Staf IT, dan Pengajar Informatika dalam mengelola infrastruktur serta membangun sistem digital institusi."
                       : "Combining a Computer Science background at BINUS with professional roles as an IT Web Developer, IT Staff, and Informatics Educator managing infrastructure and building institutional digital systems."}
                   </p>
                 </div>
-                <div className="shrink-0 rounded-2xl bg-white/10 border border-white/20 px-5 py-4 text-left sm:text-right">
-                  <p className="font-display text-3xl text-white tabular-nums">
+                <div className="shrink-0 rounded-2xl bg-white/10 border border-white/20 px-4 py-3 sm:px-5 sm:py-4 flex sm:block items-center justify-between gap-3 text-left sm:text-right">
+                  <p className="font-display text-2xl sm:text-3xl text-white tabular-nums">
                     2023–2026
                   </p>
-                  <p className="text-xs font-semibold uppercase tracking-wider text-[#97C3FF] mt-1">
+                  <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[#97C3FF] sm:mt-1">
                     BINUS UNIVERSITY
                   </p>
                 </div>
@@ -96,11 +96,11 @@ export default function EducationSection() {
         </div>
       </div>
 
-      {/* Full-Bleed Solid Cobalt Blue Timeline Band (Clean, Simple Interactive Timeline) */}
+      {/* Full-Bleed Solid Cobalt Blue Timeline Band (Compact 3-column row on mobile) */}
       <Reveal>
         <div className="bg-[#004AAD] text-white">
-          <div className="max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10 py-10 md:py-12">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0">
+          <div className="max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10 py-6 md:py-12">
+            <div className="grid grid-cols-3 gap-3 md:gap-0">
               {EDUCATION_TIMELINE.map((item, idx) => {
                 const isActive = idx === activeIdx;
                 const isLast = idx === EDUCATION_TIMELINE.length - 1;
@@ -122,9 +122,9 @@ export default function EducationSection() {
                     }`}
                   >
                     {/* Top: Year Pill & School Name */}
-                    <div className="space-y-2.5 pb-5">
+                    <div className="space-y-1.5 md:space-y-2.5 pb-3 md:pb-5">
                       <span
-                        className={`inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold tabular-nums tracking-wide transition-all duration-200 ${
+                        className={`inline-flex items-center px-2 md:px-3 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-extrabold tabular-nums tracking-wide transition-all duration-200 ${
                           isActive
                             ? "bg-white text-[#004AAD] shadow-[0_6px_16px_rgba(0,25,70,0.22)]"
                             : "bg-white/12 text-[#DCEBFF] group-hover:bg-white/20"
@@ -133,7 +133,7 @@ export default function EducationSection() {
                         {item.period}
                       </span>
                       <h3
-                        className={`font-sans text-xl md:text-2xl font-extrabold tracking-tight uppercase transition-colors duration-200 ${
+                        className={`font-sans text-xs sm:text-base md:text-2xl font-extrabold tracking-tight uppercase leading-tight transition-colors duration-200 ${
                           isActive ? "text-white" : "text-white/75 group-hover:text-white"
                         }`}
                       >

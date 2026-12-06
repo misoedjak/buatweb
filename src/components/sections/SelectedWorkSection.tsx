@@ -100,8 +100,8 @@ const PROJECT_FILTERS = [
   { id: "all", idLabel: "Semua Proyek", enLabel: "All Projects" },
   { id: "workspace", idLabel: "Aplikasi Gereja & Alkitab", enLabel: "Church & Bible App", slugs: ["lighthouse-suite"] },
   { id: "edtech", idLabel: "EdTech & Sekolah", enLabel: "EdTech & School", slugs: ["nova-academy", "cab-eraport", "cab-payroll-portal", "cab-siak"] },
-  { id: "commerce", idLabel: "E-Commerce", enLabel: "E-Commerce", slugs: ["cab-bookstore"] },
-  { id: "brand", idLabel: "Brand & Event", enLabel: "Brand & Event", slugs: ["maganta-creo"] },
+  { id: "commerce", idLabel: "E-Commerce", enLabel: "E-Commerce", slugs: ["cab-bookstore", "dcika-bakery"] },
+  { id: "brand", idLabel: "Brand & Event", enLabel: "Brand & Event", slugs: ["maganta-creo", "dm-catering-bekasi"] },
 ] as const;
 
 const PROJECT_ID_COPY: Record<
@@ -150,6 +150,18 @@ const PROJECT_ID_COPY: Record<
       "Sistem Informasi Akademik & Keuangan (SIAK) resmi Sekolah Citra Anak Bangsa untuk jenjang PG-TK, SDK, dan SMPK dengan Google Sign-In dan aktivasi akun orang tua.",
     metricBadge: "PG-TK · SDK · SMPK",
   },
+  "dcika-bakery": {
+    category: "E-Commerce · F&B",
+    description:
+      "Website resmi dan katalog kue interaktif D'Cika Cakes & Bakery dengan simulasi custom cake, peta 30+ outlet, serta pemesanan omnichannel.",
+    metricBadge: "30+ Outlet",
+  },
+  "dm-catering-bekasi": {
+    category: "Brand & Wedding",
+    description:
+      "Website resmi katering dan wedding all-in DM Catering Bekasi dengan direktori 94 gedung rekanan, galeri reels asli, serta formulir reservasi WhatsApp.",
+    metricBadge: "94 Gedung",
+  },
 };
 
 export default function SelectedWorkSection() {
@@ -170,7 +182,7 @@ export default function SelectedWorkSection() {
   return (
     <section
       id="work"
-      className="relative bg-white py-14 md:py-20 overflow-hidden scroll-mt-20"
+      className="relative bg-white py-10 md:py-20 overflow-hidden scroll-mt-20"
     >
       {/* Top-Left Subtle Wave Watermark (Slide 6) */}
       <TopographicWaves className="pointer-events-none absolute -top-16 -left-16 w-60 h-60 text-[#EFF1F4] select-none" />
@@ -187,17 +199,17 @@ export default function SelectedWorkSection() {
 
       <div className="relative z-10 max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10">
         {/* Section Title Row */}
-        <div className="flex flex-wrap items-start gap-4 pb-6 md:pb-8 lg:pr-56">
+        <div className="flex flex-wrap items-start gap-4 pb-4 md:pb-8 lg:pr-56">
           <h2 className="font-display text-[clamp(2.4rem,4.8vw,4.2rem)] leading-[0.92] uppercase text-[#004AAD]">
             {lang === "id" ? "PORTOFOLIO PROYEK" : "PROJECT PORTFOLIO"}
           </h2>
         </div>
 
-        {/* Interactive Project Category Filter */}
+        {/* Interactive Project Category Filter (Single-row swipe on mobile) */}
         <div
           role="tablist"
           aria-label={lang === "id" ? "Filter proyek berdasarkan kategori" : "Filter projects by category"}
-          className="flex flex-wrap items-center gap-2 pb-10 md:pb-12"
+          className="flex flex-nowrap overflow-x-auto items-center gap-2 pb-4 -mx-5 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:px-0 sm:flex-wrap sm:pb-10 md:pb-12"
         >
           {PROJECT_FILTERS.map((filter) => {
             const active = filter.id === activeFilter;
@@ -214,7 +226,7 @@ export default function SelectedWorkSection() {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setActiveFilter(filter.id)}
-                className={`inline-flex items-center gap-2 min-h-[40px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004AAD] active:scale-[0.97] ${
+                className={`shrink-0 inline-flex items-center gap-2 min-h-[38px] sm:min-h-[40px] px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004AAD] active:scale-[0.97] ${
                   active
                     ? "bg-[#004AAD] text-white shadow-[0_6px_16px_rgba(0,74,173,0.2)]"
                     : "bg-[#F4F8FF] text-[#004AAD] border border-[#004AAD]/20 hover:border-[#004AAD] hover:bg-[#EAF2FF]"
@@ -235,8 +247,18 @@ export default function SelectedWorkSection() {
           })}
         </div>
 
-        {/* 3-Column Rounded Card Grid (Exact Slide 6 Visual Structure for all 6 Projects) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-9">
+        {/* Mobile Swipe Hint */}
+        <div className="md:hidden flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#3A5683] pb-3">
+          <span>
+            {filteredProjects.length} {lang === "id" ? "Proyek" : "Projects"}
+          </span>
+          <span className="text-[#004AAD]">
+            {lang === "id" ? "Geser ke samping →" : "Swipe sideways →"}
+          </span>
+        </div>
+
+        {/* Mobile Horizontal Snap Carousel + Desktop 3-Column Rounded Card Grid */}
+        <div className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-3 -mx-5 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-8 lg:gap-9">
           {filteredProjects.map((project) => {
             const heroVisual = project.visuals.find((v) => v.src)?.src;
             const leadMetric = project.caseStudy.verifiedOutcomes[0];
@@ -245,13 +267,13 @@ export default function SelectedWorkSection() {
               <article
                 id={`project-${project.slug}`}
                 key={project.slug}
-                className="group flex flex-col justify-between space-y-4"
+                className="group w-[82vw] max-w-[315px] shrink-0 snap-start rounded-[24px] bg-[#FAFBFD] border border-[#004AAD]/12 p-3.5 md:w-auto md:max-w-none md:shrink md:rounded-none md:bg-transparent md:border-0 md:p-0 flex flex-col justify-between space-y-3 md:space-y-4"
               >
-                <div className="space-y-4">
+                <div className="space-y-3 md:space-y-4">
                   {/* Large Rounded Image / Preview Frame (Clickable to Screens) */}
                   <Link
                     href={`/work/${project.slug}`}
-                    className="relative block aspect-[4/3] w-full rounded-[24px] overflow-hidden bg-[#EFF1F4] border-2 border-[#004AAD]/10 shadow-[0_12px_30px_rgba(0,74,173,0.08)] group-hover:border-[#004AAD] group-hover:shadow-[0_18px_40px_rgba(0,74,173,0.16)] transition-all"
+                    className="relative block aspect-[4/3] w-full rounded-[18px] md:rounded-[24px] overflow-hidden bg-[#EFF1F4] border-2 border-[#004AAD]/10 shadow-[0_12px_30px_rgba(0,74,173,0.08)] group-hover:border-[#004AAD] group-hover:shadow-[0_18px_40px_rgba(0,74,173,0.16)] transition-all"
                   >
                     <ProjectCardPreview
                       slug={project.slug}
@@ -266,15 +288,15 @@ export default function SelectedWorkSection() {
                   </Link>
 
                   {/* Bold Centered/Clean Blue Title + Category + Outcome */}
-                  <div className="space-y-2 px-1">
-                    <div className="flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wider text-[#3A5683]">
-                      <span>
+                  <div className="space-y-1.5 md:space-y-2 px-0.5 md:px-1">
+                    <div className="flex items-center justify-between gap-2 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[#3A5683]">
+                      <span className="truncate">
                         {lang === "id" && PROJECT_ID_COPY[project.slug]
                           ? PROJECT_ID_COPY[project.slug].category
                           : project.category.split("·")[0].trim()}
                       </span>
                       {leadMetric && (
-                        <span className="px-2.5 py-0.5 rounded-full bg-[#EFF5FF] text-[#004AAD]">
+                        <span className="shrink-0 px-2.5 py-0.5 rounded-full bg-[#EFF5FF] text-[#004AAD]">
                           {lang === "id" && PROJECT_ID_COPY[project.slug]
                             ? PROJECT_ID_COPY[project.slug].metricBadge
                             : `${leadMetric.metric} ${leadMetric.label}`}
@@ -283,12 +305,12 @@ export default function SelectedWorkSection() {
                     </div>
 
                     <Link href={`/work/${project.slug}`} className="block">
-                      <h3 className="font-sans text-xl sm:text-2xl font-extrabold text-[#004AAD] group-hover:text-[#003580] transition-colors">
+                      <h3 className="font-sans text-lg sm:text-2xl font-extrabold text-[#004AAD] group-hover:text-[#003580] transition-colors">
                         {project.title}
                       </h3>
                     </Link>
 
-                    <p className="text-sm text-[#0D2448] leading-relaxed line-clamp-3">
+                    <p className="text-xs sm:text-sm text-[#0D2448] leading-relaxed line-clamp-2 md:line-clamp-3">
                       {lang === "id" && PROJECT_ID_COPY[project.slug]
                         ? PROJECT_ID_COPY[project.slug].description
                         : project.description}
@@ -297,7 +319,7 @@ export default function SelectedWorkSection() {
                 </div>
 
                 {/* Card Footer: Year & Live Site Link */}
-                <div className="flex items-center justify-between gap-3 pt-3 border-t border-[#004AAD]/15 px-1">
+                <div className="flex items-center justify-between gap-3 pt-2.5 md:pt-3 border-t border-[#004AAD]/15 px-0.5 md:px-1">
                   <span className="text-xs font-semibold text-[#3A5683] tabular-nums">
                     {project.year}
                   </span>
@@ -307,7 +329,7 @@ export default function SelectedWorkSection() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-bold uppercase tracking-wider text-[#004AAD] hover:text-[#003580] transition-colors"
+                      className="inline-flex items-center gap-1.5 min-h-[36px] md:min-h-[40px] text-xs font-bold uppercase tracking-wider text-[#004AAD] hover:text-[#003580] transition-colors"
                     >
                       <span>
                         {lang === "id" ? "Lihat Situs" : "Live Site"}
@@ -315,7 +337,7 @@ export default function SelectedWorkSection() {
                       <ExternalLink className="w-3.5 h-3.5" />
                     </a>
                   ) : (
-                    <span className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-bold uppercase tracking-wider text-[#3A5683] select-none cursor-default">
+                    <span className="inline-flex items-center gap-1.5 min-h-[36px] md:min-h-[40px] text-xs font-bold uppercase tracking-wider text-[#3A5683] select-none cursor-default">
                       <Lock className="w-3.5 h-3.5" />
                       <span>
                         {lang === "id" ? "Proyek Internal" : "Internal Project"}

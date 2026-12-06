@@ -52,7 +52,7 @@ export default function ExperienceSection() {
   return (
     <section
       id="experience"
-      className="relative bg-gradient-to-b from-[#F8FAFF] via-[#F8FAFF]/45 to-white py-12 md:py-16 overflow-hidden scroll-mt-20"
+      className="relative bg-gradient-to-b from-[#F8FAFF] via-[#F8FAFF]/45 to-white py-10 md:py-16 overflow-hidden scroll-mt-20"
     >
       {/* Subtle Bottom-Right Wave Watermark */}
       <TopographicWaves className="pointer-events-none absolute bottom-6 -right-12 w-56 h-56 text-[#EFF1F4] select-none" />
@@ -60,7 +60,7 @@ export default function ExperienceSection() {
       <div className="relative z-10 max-w-[1180px] mx-auto px-5 sm:px-8 lg:px-10">
         <Reveal>
           {/* Clean Editorial Section Heading */}
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-10 md:pb-12">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-4 pb-5 md:pb-12">
             <h2 className="font-display text-[clamp(2.4rem,4.8vw,4.2rem)] leading-[0.92] uppercase text-[#004AAD]">
               {lang === "id" ? "PENGALAMAN KERJA" : "WORK EXPERIENCE"}
             </h2>
@@ -71,20 +71,30 @@ export default function ExperienceSection() {
             </p>
           </div>
 
-          {/* 3 Equal-Height Cards with Aligned Header Rules & Bottom Baselines */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7 items-stretch">
+          {/* Mobile Swipe Hint */}
+          <div className="md:hidden flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-[#3A5683] pb-3">
+            <span>
+              {items.length} {lang === "id" ? "Peran Utama" : "Key Roles"}
+            </span>
+            <span className="text-[#004AAD]">
+              {lang === "id" ? "Geser ke samping →" : "Swipe sideways →"}
+            </span>
+          </div>
+
+          {/* Mobile Horizontal Snap Carousel + Desktop 3 Equal-Height Cards */}
+          <div className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-3 -mx-5 px-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-3 md:gap-6 lg:gap-7 items-stretch">
             {items.map((exp) => (
               <article
                 key={`${exp.organization}-${exp.role}`}
-                className="flex flex-col h-full rounded-[24px] border border-[#004AAD]/12 bg-white p-6 hover:border-[#004AAD]/35 hover:shadow-[0_14px_32px_rgba(0,74,173,0.08)] transition-all duration-200"
+                className="w-[84vw] max-w-[325px] shrink-0 snap-start md:w-auto md:max-w-none md:shrink flex flex-col h-full rounded-[24px] border border-[#004AAD]/12 bg-white p-5 md:p-6 hover:border-[#004AAD]/35 hover:shadow-[0_14px_32px_rgba(0,74,173,0.08)] transition-all duration-200"
               >
                 {/* Fixed-height Header so all 3 cobalt divider rules align horizontally */}
                 <div className="md:min-h-[96px] flex flex-col justify-between">
-                  <h3 className="font-sans text-xl font-extrabold text-[#004AAD] leading-snug">
+                  <h3 className="font-sans text-lg md:text-xl font-extrabold text-[#004AAD] leading-snug">
                     {exp.role}
                   </h3>
-                  <div className="mt-2 space-y-0.5">
-                    <p className="text-sm font-bold text-[#0D2448] tabular-nums">
+                  <div className="mt-1.5 md:mt-2 space-y-0.5">
+                    <p className="text-xs md:text-sm font-bold text-[#0D2448] tabular-nums">
                       {exp.organization} · {exp.period}
                     </p>
                     <p className="text-[11px] font-semibold uppercase tracking-wider text-[#3A5683]">
@@ -94,14 +104,16 @@ export default function ExperienceSection() {
                 </div>
 
                 {/* Aligned Solid Cobalt Rule */}
-                <div className="w-full h-[2px] bg-[#004AAD] my-5" />
+                <div className="w-full h-[2px] bg-[#004AAD] my-4 md:my-5" />
 
-                {/* Highlights */}
-                <ul className="space-y-3 flex-1">
-                  {exp.highlights.slice(0, 3).map((item) => (
+                {/* Highlights (2 concise bullets on mobile, all 3 on desktop) */}
+                <ul className="space-y-2.5 md:space-y-3 flex-1">
+                  {exp.highlights.slice(0, 3).map((item, idx) => (
                     <li
                       key={item}
-                      className="text-sm text-[#0D2448] leading-relaxed"
+                      className={`text-xs md:text-sm text-[#0D2448] leading-relaxed ${
+                        idx === 2 ? "hidden md:list-item" : ""
+                      }`}
                     >
                       {item}
                     </li>
@@ -109,11 +121,11 @@ export default function ExperienceSection() {
                 </ul>
 
                 {/* Bottom-Aligned Tech Pills */}
-                <div className="flex flex-wrap gap-1.5 pt-5 mt-5 border-t border-[#004AAD]/10">
+                <div className="flex flex-wrap gap-1.5 pt-4 mt-4 md:pt-5 md:mt-5 border-t border-[#004AAD]/10">
                   {exp.technologies.slice(0, 5).map((tech) => (
                     <span
                       key={tech}
-                      className="px-2.5 py-1 rounded-full bg-[#EFF5FF] text-xs font-semibold text-[#004AAD]"
+                      className="px-2.5 py-1 rounded-full bg-[#EFF5FF] text-[11px] md:text-xs font-semibold text-[#004AAD]"
                     >
                       {tech}
                     </span>
