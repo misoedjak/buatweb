@@ -1098,24 +1098,38 @@ export const PROJECTS: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: "/images/projects/dm-catering/hero-wedding.jpg",
-        title: "Official Wedding Reception & Editorial Burgundy Identity",
+        src: "/images/projects/dm-catering/capture-01-hero.jpg",
+        title: "Live Hero & Deep Burgundy Editorial Identity",
         caption:
-          "Dokumentasi resepsi resmi DM Catering Bekasi yang menjadi pusat visual Hero Editorial Cover dengan palet deep burgundy dan putih bersih.",
+          "Tampilan utama website DM Catering Bekasi dengan logo HD transparan, tipografi Spectral & Plus Jakarta Sans, tombol CTA bersih, dan foto resepsi asli.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/dm-catering/pelaminan-showcase.jpg",
-        title: "Pelaminan Adat & All-In Wedding Venue Directory",
+        src: "/images/projects/dm-catering/capture-02-showcase.jpg",
+        title: "Brand Credibility, Halal Indonesia & Pelaminan Showcase",
         caption:
-          "Direktori interaktif 94 gedung rekanan se-Jabodetabek lengkap dengan filter wilayah, sortir harga termurah, dan bonus gubukan otomatis.",
+          "Bagian pengenalan layanan terpadu dari dapur hingga pelaminan, dilengkapi kredensial Sertifikat Halal Indonesia, PPJI 2025-2026, dan galeri resmi.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/dm-catering/prasmanan-buffet.jpg",
-        title: "New Vanda Prasmanan Estimator & Native Reels Player",
+        src: "/images/projects/dm-catering/capture-03-reels.jpg",
+        title: "Native 1-Click Instagram Reels Video Showcase",
         caption:
-          "Kalkulator porsi prasmanan New Vanda real-time (100-1.500 pax) dan pemutar 5 video Reels asli 1-klik langsung di halaman website.",
+          "5 video Reels dokumentasi asli @dmcatering.bks yang dapat diputar langsung dalam 1 klik dengan audio tersinkronisasi di dalam website.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dm-catering/capture-04-gallery.jpg",
+        title: "Official Event Documentation & Halal Certification Gallery",
+        caption:
+          "Galeri dokumentasi acara pernikahan dan sertifikasi resmi yang dilengkapi lightbox interaktif dan tautan langsung ke unggahan Instagram.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dm-catering/capture-05-calculator.png",
+        title: "Interactive New Vanda Prasmanan Calculator (100-1.500 Pax)",
+        caption:
+          "Kalkulator estimasi porsi prasmanan real-time untuk New Vanda A, B, dan C lengkap dengan indikator otomatis Gratis 1 Set VIP Table Setup.",
         type: "authentic-capture",
       },
     ],

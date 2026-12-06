@@ -55,7 +55,13 @@ export default function ProjectVisualArt({
   if (project.slug === "dm-catering-bekasi") {
     const visuals = project.visuals.filter((v) => v.src);
     const current = visuals[activeSlide] || visuals[0];
-    const tabNames = ["01 Editorial Hero", "02 94-Venue Catalog", "03 Buffet & Reels"];
+    const tabNames = [
+      "01 Live Hero",
+      "02 Showcase",
+      "03 Video Reels",
+      "04 Gallery",
+      "05 Calculator",
+    ];
 
     return (
       <div className="relative bg-[#15181B] border border-[#34383D] overflow-hidden group">
