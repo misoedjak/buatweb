@@ -149,7 +149,14 @@ export default function ProjectVisualArt({
   if (project.slug === "dcika-bakery") {
     const visuals = project.visuals.filter((v) => v.src);
     const current = visuals[activeSlide] || visuals[0];
-    const tabNames = ["01 Video Hero", "02 34-Outlet Map", "03 2026 Catalog"];
+    const tabNames = [
+      "01 Video Hero",
+      "02 2026 Catalog",
+      "03 Custom Cake",
+      "04 Brand Story",
+      "05 34-Outlet Map",
+      "06 Order Hub",
+    ];
 
     return (
       <div className="relative bg-[#15181B] border border-[#34383D] overflow-hidden group">

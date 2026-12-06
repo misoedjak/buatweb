@@ -987,17 +987,38 @@ export const PROJECTS: ProjectItem[] = [
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/dcika/live-map.png",
-        title: "Interactive 34-Outlet Animated Map (Jabodetabek & Sulawesi)",
+        src: "/images/projects/dcika/capture-catalog.jpg",
+        title: "2026 Signature Catalog — London Cake, Cocoa Melt & Blueberry",
         caption:
-          "Peta interaktif OpenStreetMap dengan 34 titik lokasi oranye berdenyut, animasi flyTo halus antar wilayah, dan popup langsung ke Google Maps.",
+          "Katalog resmi 2026 dengan pemilih ukuran real-time (16 cm hingga 40×60 cm), badge New 2026 / Viral Box / Best Seller, dan keranjang otomatis ke WhatsApp.",
         type: "authentic-capture",
       },
       {
-        src: "/images/projects/dcika/live-catalog.jpg",
-        title: "2026 Signature Catalog — London Cake & Regional Pricing",
+        src: "/images/projects/dcika/capture-custom-cake.jpg",
+        title: "Studio Kue Perayaan & Simulasi Cepat Custom Cake",
         caption:
-          "Katalog resmi 2026 dengan pemilih ukuran real-time, switcher harga Jabodetabek vs Makassar–Kendari, dan keranjang otomatis ke WhatsApp.",
+          "Panduan ukuran porsi per acara dan simulator interaktif untuk Photo Cake, 2-Tier Birthday, 3D Fondant Modeling, dan Party Size.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dcika/capture-about.jpg",
+        title: "Brand Story — Dari Bazar Bekasi ke 30+ Outlet di Indonesia",
+        caption:
+          "Kisah perjalanan D'Cika sejak 2011 lengkap dengan foto outlet asli, sertifikasi Halal MUI & Dinas Kesehatan, serta komitmen bahan segar tanpa pengawet.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dcika/capture-map.png",
+        title: "Interactive 34-Outlet Animated Map (Jabodetabek & Sulawesi)",
+        caption:
+          "Peta interaktif OpenStreetMap dengan filter wilayah (Bekasi 12, Jakarta 10, Depok & Bogor 6, Makassar & Kendari 6) dan pin oranye berdenyut.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dcika/capture-omnichannel.png",
+        title: "Omnichannel Ordering Hub (WA, GoFood, GrabFood & Official Store)",
+        caption:
+          "Pusat kanal pemesanan resmi yang menghubungkan WhatsApp, GoFood, GrabFood, ShopeeFood, Shopee Mall, Tokopedia, dan Price List PDF 2026.",
         type: "authentic-capture",
       },
     ],
