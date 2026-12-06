@@ -176,14 +176,14 @@ export default function InteractiveBubbleDock() {
           onClick={() => setOpen((prev) => !prev)}
           aria-expanded={open}
           aria-label="Toggle BUATWEB Quick Brief"
-          className="group inline-flex items-center gap-2.5 h-12 px-4 sm:px-5 rounded-full bg-[#004AAD] text-white text-xs sm:text-sm font-bold shadow-[0_12px_28px_rgba(0,74,173,0.34)] hover:bg-[#003580] hover:-translate-y-0.5 active:scale-95 transition-all cursor-pointer"
+          className="group inline-flex items-center justify-center gap-2.5 w-12 h-12 sm:w-auto sm:h-12 sm:px-5 rounded-full bg-[#004AAD] text-white border-2 border-white/85 text-xs sm:text-sm font-bold shadow-[0_12px_28px_rgba(0,30,80,0.38)] hover:bg-[#003580] hover:-translate-y-0.5 active:scale-95 transition-all cursor-pointer"
         >
-          <span className="relative flex h-2.5 w-2.5">
+          <span className="hidden sm:flex relative h-2.5 w-2.5">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#97C3FF] opacity-75" />
             <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#97C3FF]" />
           </span>
-          <MessageCircle className="w-4 h-4 shrink-0" />
-          <span>
+          <MessageCircle className="w-5 h-5 sm:w-4 sm:h-4 shrink-0" />
+          <span className="hidden sm:inline">
             {open
               ? lang === "id"
                 ? "Tutup"
