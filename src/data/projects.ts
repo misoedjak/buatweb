@@ -1051,6 +1051,124 @@ export const PROJECTS: ProjectItem[] = [
       visualMode: "ux-flow",
     },
   },
+  {
+    number: "09",
+    slug: "dm-catering-bekasi",
+    title: "DM CATERING BEKASI",
+    category: "Wedding & Catering Flagship · Interactive Web",
+    role: "UI/UX Designer & Web Developer",
+    year: "2026",
+    projectStatus: "Live Interactive Wedding & Catering Flagship",
+    audience: "Engaged Couples, Families & Event Planners in Jabodetabek",
+    headline: "An interactive royal banquet showcase with 94 Jabodetabek wedding venues.",
+    description:
+      "A bespoke digital flagship for DM Catering Bekasi (@dmcatering.bks), featuring a deep burgundy and porcelain editorial identity, a searchable 94-venue All-In Wedding directory with live pax & bonus stall updates, a real-time New Vanda buffet calculator, 1-click native HTML5 Instagram Reels playback, interactive Google Maps, and pre-filled WhatsApp reservations.",
+    problemSolved:
+      "Replaces scattered Instagram price-list carousels and Linktree redirects with one fast, mobile-first destination where couples can filter 94 partner venues by region and budget, calculate catering estimates live, watch official event Reels inline, and inquire via WhatsApp in one tap.",
+    technologies: [
+      "HTML5",
+      "Modern CSS3",
+      "Vanilla JavaScript",
+      "HTML5 Video + Synced Audio",
+      "Google Maps Embed",
+      "WCAG AAA Typography",
+      "GitHub Pages",
+    ],
+    coreFeatures: [
+      "Searchable, sortable, and paginated directory of 94 official Jabodetabek wedding venues across 300, 500, and 1.000 pax tiers",
+      "Dynamic Bonus Gubukan strip that automatically updates included live food stalls per guest tier (collapsible on mobile)",
+      "Live New Vanda Prasmanan estimator slider (100-1.500 pax) with automatic Free VIP Table Setup threshold feedback",
+      "Native 1-click HTML5 Reels cinema modal playing 5 official @dmcatering.bks videos with synchronized audio",
+      "Mobile-first Editorial Cover Hero, smooth floating overlay navigation drawer, and horizontal scroll-snap package carousels",
+      "Interactive Jatibening office Google Maps card and context-aware WhatsApp consultation drawer for Admin 1 & Admin 2",
+    ],
+    liveUrl: "https://misoedjak.github.io/dm-catering-bekasi/",
+    clusterId: "cluster-dmcatering",
+    clusterCoordinates: [1.65, -0.45, 2.1],
+    accentColor: "#4A1D24",
+    subsystems: [
+      {
+        name: "DM Catering Bekasi Flagship (94-Venue Directory)",
+        url: "https://misoedjak.github.io/dm-catering-bekasi/",
+        description:
+          "Interactive wedding & catering catalog featuring 94 verified Jabodetabek partner venues, live buffet calculator, native Reels modal, and WhatsApp booking.",
+        achievement: "100% real brand assets, WCAG AA/AAA contrast & zero-overflow mobile UX",
+        stack: ["HTML5", "CSS3", "Vanilla JS", "HTML5 Video", "Google Maps"],
+      },
+    ],
+    visuals: [
+      {
+        src: "/images/projects/dm-catering/hero-wedding.jpg",
+        title: "Official Wedding Reception & Editorial Burgundy Identity",
+        caption:
+          "Dokumentasi resepsi resmi DM Catering Bekasi yang menjadi pusat visual Hero Editorial Cover dengan palet deep burgundy dan putih bersih.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dm-catering/pelaminan-showcase.jpg",
+        title: "Pelaminan Adat & All-In Wedding Venue Directory",
+        caption:
+          "Direktori interaktif 94 gedung rekanan se-Jabodetabek lengkap dengan filter wilayah, sortir harga termurah, dan bonus gubukan otomatis.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/dm-catering/prasmanan-buffet.jpg",
+        title: "New Vanda Prasmanan Estimator & Native Reels Player",
+        caption:
+          "Kalkulator porsi prasmanan New Vanda real-time (100-1.500 pax) dan pemutar 5 video Reels asli 1-klik langsung di halaman website.",
+        type: "authentic-capture",
+      },
+    ],
+    caseStudy: {
+      introduction:
+        "DM Catering Bekasi (@dmcatering.bks) is a Halal-certified Indonesian catering and all-in wedding vendor based in Jatibening, Pondok Gede, Bekasi, serving couples across Greater Jakarta with 94 partner venues.",
+      problemOrOpportunity:
+        "Prospective brides and grooms previously had to swipe through multi-slide Instagram price sheets and message admins manually just to compare venue packages or estimate buffet costs.",
+      engineeringApproach:
+        "Crafted a zero-bloat static web flagship using DM Catering's authentic deep burgundy and champagne-gold identity, pairing Spectral and Plus Jakarta Sans typography with a paginated 94-venue directory, real-time buffet slider calculator, locally hosted 1-click Reels playback, and pre-formatted WhatsApp inquiry flows.",
+      architectureLayers: [
+        {
+          layer: "01 / MOBILE-FIRST EDITORIAL COVER & NAVIGATION",
+          component: "Full-Bleed Mobile Hero + Smooth Overlay Drawer",
+          specification:
+            "Pairs an editorial full-bleed wedding hero on mobile with an auto-gliding expo/certification ribbon, quick service router, and zero-shift floating overlay menu.",
+        },
+        {
+          layer: "02 / 94-VENUE DIRECTORY & LIVE BUFFET ESTIMATOR",
+          component: "Filterable Venue Grid + New Vanda Pax Calculator",
+          specification:
+            "Filters 94 verified Jabodetabek venues by region, search query, tier availability, and price sort, alongside an interactive 100-1.500 pax catering calculator.",
+        },
+        {
+          layer: "03 / NATIVE REELS CINEMA & WHATSAPP CONVERSION",
+          component: "1-Click Synced HTML5 Video Modal + Inquiry Drawer",
+          specification:
+            "Streams official brand Reels locally without external Instagram iframe blocks, paired with an interactive Google Maps embed and 1-tap WhatsApp quote composer.",
+        },
+      ],
+      verifiedOutcomes: [
+        {
+          metric: "94 Venues",
+          label: "Verified Jabodetabek Directory",
+          context:
+            "Covers Bekasi, East/South/Central/North Jakarta, Depok, and Sentul with exact 300, 500, and 1.000 pax pricing.",
+        },
+        {
+          metric: "1-Click Play",
+          label: "5 Official Reels Inline",
+          context:
+            "Native HTML5 video + synced audio playback in a centered cinema modal with zero external redirect friction.",
+        },
+        {
+          metric: "WCAG AAA",
+          label: "Contrast & Mobile Verified",
+          context:
+            "Audited on 1440×900 desktop and 390×844 mobile with 44px+ touch targets, zero horizontal overflow, and zero console errors.",
+        },
+      ],
+      visualMode: "ux-flow",
+    },
+  },
 ];
 
 export function getProjectBySlug(slug: string): ProjectItem | undefined {

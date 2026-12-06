@@ -5,7 +5,8 @@ export type ClusterId =
   | "cluster-cab-store"
   | "cluster-cab-eraport"
   | "cluster-cab-ops"
-  | "cluster-dcika";
+  | "cluster-dcika"
+  | "cluster-dmcatering";
 
 export type SectionId =
   | "hero"
