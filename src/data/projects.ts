@@ -1318,6 +1318,120 @@ export const PROJECTS: ProjectItem[] = [
       visualMode: "ux-flow",
     },
   },
+  {
+    number: "11",
+    slug: "brew-and-bagel",
+    title: "BREW & BAGEL",
+    category: "F&B Digital Storefront · Multi-Branch Web App",
+    role: "UI/UX Designer & Front-End Engineer",
+    year: "2026",
+    projectStatus: "Live F&B Flagship Website",
+    audience: "Urban Coffee & Artisan Bagel Customers (Bekasi & West Jakarta)",
+    headline: "Fresh bagels, poured with bold coffee.",
+    description:
+      "A brand-faithful, bilingual (EN/ID) digital storefront for Brew & Bagel (@brewandbagel.id) unifying two Jakarta/Bekasi branches, 51 real product photos, live WIB open/closed hours, a self-pickup WhatsApp order bag, and 1L bulk event inquiries.",
+    problemSolved:
+      "Customers previously had to jump between Instagram, Linktree, and GrabFood just to check branch availability or order 1L bottles. This storefront brings both branches, daily promos, community events, and zero-commission self-pickup WhatsApp ordering under one roof.",
+    technologies: [
+      "HTML5",
+      "CSS Custom Properties",
+      "Vanilla JavaScript",
+      "JSON-LD Local SEO",
+      "WhatsApp Deep Linking",
+      "Vercel",
+    ],
+    coreFeatures: [
+      "1-to-1 Instagram brand identity: electric royal cobalt, subway-tile white, official mascot badge, and cropped promo visuals",
+      "51 real official product photos across HIVE Harapan Indah (Bekasi) and BP Jl. Panjang (JakBar) with branch-aware pricing",
+      "Visual selling spotlight (Most-Loved Signatures), 3-step ordering guide, simplified search/category menu, and floating WhatsApp checkout bar",
+      "Real-time WIB (UTC+7) open/closed branch status and instant EN / ID bilingual toggle with localStorage persistence",
+      "Self-pickup WhatsApp Order Bag (with custom order notes) plus dedicated 1L Series & Bulk Event Inquiry builder",
+      "Bilingual 6-question FAQ accordion paired with Organization, CafeOrCoffeeShop, and FAQPage JSON-LD structured data",
+    ],
+    liveUrl: "https://brew-and-bagel.vercel.app/",
+    clusterId: "cluster-maganta",
+    clusterCoordinates: [-1.4, -1.6, 1.3],
+    accentColor: "#6F9DFF",
+    visuals: [
+      {
+        src: "/images/projects/brew-and-bagel/hero.png",
+        title: "Royal Cobalt Hero · Official Mascot & Live WIB Branch Hours",
+        caption:
+          "Halaman utama mengikuti identitas Instagram @brewandbagel.id dengan warna biru kobalt, lencana maskot resmi, jam buka otomatis WIB, dan bingkai foto galeri putih.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/brew-and-bagel/signatures-menu.png",
+        title: "Visual Selling Spotlight · 3-Step Guide & Most-Loved Signatures",
+        caption:
+          "Sorotan 4 menu andalan dengan foto asli produk, panduan pemesanan 3 langkah, pemilihan cabang Bekasi/JakBar, dan pencarian menu cepat.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/brew-and-bagel/one-liter-catering.png",
+        title: "Brew & Bagel 1L Series & Bulk Event Inquiry Builder",
+        caption:
+          "Kartu horizontal botol 1L berproporsi tinggi bersanding dengan formulir pemesanan acara dan kantor yang langsung terhubung ke WhatsApp cabang.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/brew-and-bagel/faq-checkout.png",
+        title: "Bilingual FAQ Accordion & Floating Self-Pickup Checkout Bar",
+        caption:
+          "Bagian FAQ dwi-bahasa (EN/ID) dengan skema FAQPage JSON-LD dan bilah checkout melayang yang memudahkan konversi pesanan self-pickup ke WhatsApp.",
+        type: "authentic-capture",
+      },
+    ],
+    caseStudy: {
+      introduction:
+        "Brew & Bagel (@brewandbagel.id) is a growing specialty coffee and artisan bagel brand with two branches at HIVE Harapan Indah (Bekasi) and SPBU BP-AKR Jalan Panjang (West Jakarta). I designed and built a fast, zero-dependency flagship website tailored directly to their visual identity and customer ordering habits.",
+      problemOrOpportunity:
+        "Relying solely on Instagram, Linktree, and delivery marketplaces fragments the customer experience, hides branch-exclusive items like HIVE's Korean Salt Bread and Salmon Bagel, and loses direct self-pickup and corporate 1L bulk orders to platform commissions.",
+      engineeringApproach:
+        "Built a clean, token-driven static web application anchored strictly in Brew & Bagel's real royal-cobalt and subway-tile aesthetic, incorporating 51 official product photos, live UTC+7 WIB branch hours, a streamlined 2-row menu discovery flow, a self-pickup WhatsApp bag with a floating conversion bar, and structured local SEO schemas.",
+      architectureLayers: [
+        {
+          layer: "01 / BRAND-TRUE VISUAL SYSTEM",
+          component: "Tokenized CSS + Official Assets & GPU Motion",
+          specification:
+            "Electric royal cobalt and subway-tile white palette with Archivo display typography, official circular mascot badge, and reduced-motion-safe animations.",
+        },
+        {
+          layer: "02 / MULTI-BRANCH MENU & ORDER ENGINE",
+          component: "Branch-Aware Catalog + Self-Pickup WhatsApp Bag",
+          specification:
+            "51 real product photos synced across Bekasi and JakBar availability, real-time WIB open/closed clock stamps, bilingual EN/ID switching, and pre-formatted WhatsApp pickup and 1L bulk messages.",
+        },
+        {
+          layer: "03 / DISCOVERY, CONVERSION & LOCAL SEO",
+          component: "Signature Spotlight, Floating Checkout & JSON-LD",
+          specification:
+            "Photo-first visual selling cards, 3-step ordering bar, floating checkout bar, bilingual FAQ accordion, and Organization + CafeOrCoffeeShop + FAQPage structured data.",
+        },
+      ],
+      verifiedOutcomes: [
+        {
+          metric: "51 Items",
+          label: "Real Official Product Photos",
+          context:
+            "Every bagel, salt bread, pastry, signature coffee, non-coffee drink, and 1L bottle displayed with authentic branch-specific photography.",
+        },
+        {
+          metric: "2 Branches",
+          label: "Live WIB Status & Pricing",
+          context:
+            "Automatic UTC+7 open/closed indicators and exact menu differentiation between HIVE Harapan Indah and BP Jl. Panjang.",
+        },
+        {
+          metric: "0% Fee",
+          label: "Direct Self-Pickup & 1L Bulk",
+          context:
+            "Streamlines direct WhatsApp self-pickup and office/event catering inquiries while routing delivery cleanly to GoFood and GrabFood.",
+        },
+      ],
+      visualMode: "ux-flow",
+    },
+  },
 ];
 
 export function getProjectBySlug(slug: string): ProjectItem | undefined {
