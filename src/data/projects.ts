@@ -1218,6 +1218,106 @@ export const PROJECTS: ProjectItem[] = [
       visualMode: "ux-flow",
     },
   },
+  {
+    number: "10",
+    slug: "mlc-preschool",
+    title: "MLC PRESCHOOL",
+    category: "Early Childhood EdTech · Preschool & Parent Portal",
+    role: "UI/UX Designer & Full-Stack Engineer",
+    year: "2026",
+    projectStatus: "Live Preschool Website & Attendance Portal",
+    audience: "Parents, Early Childhood Educators & School Administrators (Bekasi)",
+    headline: "Learning with care, growing with character.",
+    description:
+      "A warm, bilingual (ID/EN) digital home and operations portal for Marbel Learning Center (MLC Preschool) in Jatikramat, Bekasi — unifying school profile, age-filtered programs (Baby Marbel to Mini Marbel), trial class registration, facility gallery, and role-based attendance & daily journal portals for Parents, Teachers, and Admins.",
+    problemSolved:
+      "Parents looking for an early childhood center often struggle to compare age-group schedules, fees, and classroom facilities, while teachers rely on manual paper logs for daily attendance and child reports. MLC Preschool brings transparent enrollment and daily parent-teacher tracking into one calm, friendly web app.",
+    technologies: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Bilingual i18n (ID/EN)",
+      "GitHub Pages",
+    ],
+    coreFeatures: [
+      "Bilingual (ID/EN) school profile showcasing Marbel Learning Center's 4.9/5 Google rating, reception, and real classroom photography",
+      "Interactive program catalog with child age-group filters (1–2.5 yrs, 2.5–4 yrs, 4–6 yrs, 7–9 yrs) and detailed class modals",
+      "Guided Trial Class registration flow and interactive digital school booklet & facility gallery lightbox",
+      "Role-based portal architecture with dedicated views for Parents, Teachers (Guru), and School Administrators",
+      "Transparent daily attendance tracking, session renewal alerts, and child activity journal updates for parents",
+      "Warm cream, berry-rose, and espresso visual system crafted specifically for early childhood trust and mobile parent usability",
+    ],
+    liveUrl: "https://misoedjak.github.io/mlc-preschool-portal/",
+    clusterId: "cluster-cab-ops",
+    clusterCoordinates: [1.6, -1.8, 1.1],
+    accentColor: "#E06D94",
+    visuals: [
+      {
+        src: "/images/projects/mlc-preschool/hero.png",
+        title: "MLC Preschool Hero · Company Profile & Portal Entry",
+        caption:
+          "Halaman utama Marbel Learning Center (MLC Preschool) Bekasi dengan rating Google 4,9/5, foto asli ruang kelas & resepsionis, tombol Daftar Trial Class, serta akses langsung Portal Absensi.",
+        type: "authentic-capture",
+      },
+      {
+        src: "/images/projects/mlc-preschool/programs.png",
+        title: "Age-Filtered Class Programs · Baby Marbel & Mini Marbel",
+        caption:
+          "Katalog program kelas dwi-bahasa (ID/EN) dengan filter rentang usia anak, rincian sesi per minggu, kapasitas kelas, durasi, dan biaya transparan.",
+        type: "authentic-capture",
+      },
+    ],
+    caseStudy: {
+      introduction:
+        "Marbel Learning Center (MLC Preschool) is a child-centered early childhood education center in Jatikramat, Jatiasih, Kota Bekasi. I designed and built their official bilingual web platform combining a welcoming parent-facing company profile with a structured multi-role attendance and daily journal portal.",
+      problemOrOpportunity:
+        "Prospective parents needed a trustworthy, mobile-friendly way to inspect real classrooms, understand age-appropriate programs, and book a trial class, while teachers and admins needed a unified portal to log attendance and keep families informed daily.",
+      engineeringApproach:
+        "Engineered a static-export-ready Next.js 16 + React 19 + TypeScript + Tailwind CSS 4 web application with an instant ID/EN i18n context, interactive program detail and renewal modals, a facility lightbox gallery, and separated Parent, Guru, and Admin portal views.",
+      architectureLayers: [
+        {
+          layer: "01 / PARENT-FACING COMPANY PROFILE & BOOKLET",
+          component: "Next.js 16 Static App + Bilingual ID/EN Engine",
+          specification:
+            "Warm, high-trust editorial landing page featuring real school photography, age-filtered program cards, digital booklet, and trial class registration.",
+        },
+        {
+          layer: "02 / MULTI-ROLE PRESCHOOL PORTAL",
+          component: "Parent, Guru & Admin Operational Views",
+          specification:
+            "Dedicated role-based routes (`/parent`, `/guru`, `/admin`) supporting daily attendance logging, session quota tracking, renewal reminders, and parent progress visibility.",
+        },
+        {
+          layer: "03 / AUTOMATED STATIC DEPLOYMENT",
+          component: "GitHub Actions + GitHub Pages Pipeline",
+          specification:
+            "Zero-cost, high-availability static export workflow (`STATIC_EXPORT=true`) deployed automatically on every push to main.",
+        },
+      ],
+      verifiedOutcomes: [
+        {
+          metric: "3 Portals",
+          label: "Parent, Guru & Admin",
+          context:
+            "Unified role-based experience for daily attendance, child journals, and class administration.",
+        },
+        {
+          metric: "ID / EN",
+          label: "Instant Bilingual Switch",
+          context:
+            "Complete Indonesian and English localization across landing pages, program cards, and portal workflows.",
+        },
+        {
+          metric: "4.9 / 5",
+          label: "Brand-True Trust Showcase",
+          context:
+            "Highlights authentic Jatikramat classroom photos, transparent tuition, and streamlined Trial Class sign-up.",
+        },
+      ],
+      visualMode: "ux-flow",
+    },
+  },
 ];
 
 export function getProjectBySlug(slug: string): ProjectItem | undefined {
